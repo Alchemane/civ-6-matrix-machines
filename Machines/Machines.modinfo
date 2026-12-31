@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="8f2163f7-99ba-49b2-afb8-2d8e6d0c022a" version="2">
+  <Properties>
+    <Name>The Machines (Overpowered)</Name>
+    <Authors>Sanakan</Authors>
+    <Description>Build the economy of Zero-One and learn from every war.</Description>
+    <Created>1797210214</Created>
+    <Teaser>Lead the Machines of Zero-One.</Teaser>
+    <CompatibleVersions>1.2,2.0</CompatibleVersions>
+  </Properties>
+  <ActionCriteria>
+    <Criteria id="RULESET_XP1_OR_XP2">
+      <RuleSetInUse>RULESET_EXPANSION_1,RULESET_EXPANSION_2</RuleSetInUse>
+    </Criteria>
+    <Criteria id="RULESET_XP2">
+      <RuleSetInUse>RULESET_EXPANSION_2</RuleSetInUse>
+    </Criteria>
+  </ActionCriteria>
+  <FrontEndActions>
+    <UpdateDatabase id="Machines_Config">
+      <Properties>
+        <LoadOrder>100</LoadOrder>
+      </Properties>
+      <File>Core/Machines_Config.sql</File>
+    </UpdateDatabase>
+    <UpdateIcons id="Machines_Icons">
+      <File>Icons/Machines_Icons.xml</File>
+    </UpdateIcons>
+    <UpdateArt id="Machines_Art">
+      <File>Machines.dep</File>
+    </UpdateArt>
+    <UpdateText id="Machines_Text">
+      <File>Text/Machines_Text.xml</File>
+    </UpdateText>
+    <UpdateColors id="Machines_Colors">
+      <File>Core/Machines_Colors.sql</File>
+    </UpdateColors>
+  </FrontEndActions>
+  <InGameActions>
+    <UpdateDatabase id="Machines_Base">
+      <Properties>
+        <LoadOrder>100</LoadOrder>
+      </Properties>
+      <File>Core/Machines_Civilization.sql</File>
+      <File>Core/Machines_Units.sql</File>
+      <File>Core/Machines_Battery.sql</File>
+      <File>Core/Machines_Traits.sql</File>
+      <File>Core/Machines_Agenda.sql</File>
+      <File>Core/Machines_AI.sql</File>
+    </UpdateDatabase>
+    <UpdateDatabase id="Machines_ExpansionLoyalty" criteria="RULESET_XP1_OR_XP2">
+      <Properties>
+        <LoadOrder>250</LoadOrder>
+      </Properties>
+      <File>Core/DLC/Machines_XP1.sql</File>
+    </UpdateDatabase>
+    <UpdateDatabase id="Machines_GatheringStorm" criteria="RULESET_XP2">
+      <Properties>
+        <LoadOrder>300</LoadOrder>
+      </Properties>
+      <File>Core/DLC/Machines_XP2.sql</File>
+    </UpdateDatabase>
+    <UpdateDatabase id="Machines_Economy">
+      <Properties>
+        <LoadOrder>9500</LoadOrder>
+      </Properties>
+      <File>Core/Machines_Economy.sql</File>
+    </UpdateDatabase>
+    <AddGameplayScripts id="Machines_Gameplay">
+      <File>Core/Lua/Machines_Gameplay.lua</File>
+      <File>Core/Lua/Machines_Siege.lua</File>
+    </AddGameplayScripts>
+    <ImportFiles id="Machines_DistrictBanner">
+      <File priority="-1">Core/Lua/CityBannerManager_Machines.lua</File>
+    </ImportFiles>
+    <UpdateIcons id="Machines_Icons">
+      <File>Icons/Machines_Icons.xml</File>
+    </UpdateIcons>
+    <UpdateArt id="Machines_Art">
+      <File>Machines.dep</File>
+    </UpdateArt>
+    <UpdateText id="Machines_Text">
+      <File>Text/Machines_Text.xml</File>
+      <File>Text/Machines_Text_Diplomacy.xml</File>
+    </UpdateText>
+    <UpdateColors id="Machines_Colors">
+      <File>Core/Machines_Colors.sql</File>
+    </UpdateColors>
+    <UpdateDatabase id="SGA_Machines_Normalisation_DB">
+      <Properties><LoadOrder>1000000</LoadOrder></Properties>
+      <File>Core/Machines_Normalisation.sql</File>
+    </UpdateDatabase>
+    <AddGameplayScripts id="SGA_Machines_Normalisation_Lua">
+      <Properties><LoadOrder>1000000</LoadOrder></Properties>
+      <File>Core/Lua/Machines_Normalisation.lua</File>
+    </AddGameplayScripts>
+  </InGameActions>
+  <Files>
+    <File>Core/Machines_Normalisation.sql</File>
+    <File>Core/Lua/Machines_Normalisation.lua</File>
+    <File>ArtDefs/Buildings.artdef</File>
+    <File>ArtDefs/Districts.artdef</File>
+    <File>ArtDefs/FallbackLeaders.artdef</File>
+    <File>ArtDefs/Units.artdef</File>
+    <File>ArtDefs/Cultures.artdef</File>
+    <File>ArtDefs/Civilizations.artdef</File>
+    <File>Core/DLC/Machines_XP1.sql</File>
+    <File>Core/DLC/Machines_XP2.sql</File>
+    <File>Core/Lua/CityBannerManager_Machines.lua</File>
+    <File>Core/Lua/Machines_Gameplay.lua</File>
+    <File>Core/Machines_Agenda.sql</File>
+    <File>Core/Machines_AI.sql</File>
+    <File>Core/Machines_Battery.sql</File>
+    <File>Core/Machines_Civilization.sql</File>
+    <File>Core/Machines_Colors.sql</File>
+    <File>Core/Machines_Config.sql</File>
+    <File>Core/Machines_Economy.sql</File>
+    <File>Core/Machines_Traits.sql</File>
+    <File>Core/Machines_Units.sql</File>
+    <File>Icons/Machines_Icons.xml</File>
+    <File>Machines.dep</File>
+    <File>Platforms/MacOS/BLPs/Machines_LeaderFallbacks.blp</File>
+    <File>Platforms/MacOS/BLPs/Machines_UILeaders.blp</File>
+    <File>Platforms/MacOS/BLPs/UI/Machines_Icons.blp</File>
+    <File>Platforms/Windows/BLPs/Machines_LeaderFallbacks.blp</File>
+    <File>Platforms/Windows/BLPs/Machines_UILeaders.blp</File>
+    <File>Platforms/Windows/BLPs/UI/Machines_Icons.blp</File>
+    <File>Text/Machines_Text.xml</File>
+    <File>Text/Machines_Text_Diplomacy.xml</File>
+    <File>Core/Lua/Machines_Siege.lua</File>
+  </Files>
+</Mod>

@@ -1,0 +1,1828 @@
+<?xml version='1.0' encoding='utf-8'?>
+<GameData>
+  <LocalizedText>
+    <Row Tag="LOC_CIVILIZATION_SGA_MACHINES_NAME" Language="en_US">
+      <Text>Machines (Overpowered)</Text>
+    </Row>
+    <Row Tag="LOC_CIVILIZATION_SGA_MACHINES_DESCRIPTION" Language="en_US">
+      <Text>The Machine Civilization (Overpowered)</Text>
+    </Row>
+    <Row Tag="LOC_CIVILIZATION_SGA_MACHINES_ADJECTIVE" Language="en_US">
+      <Text>Machine</Text>
+    </Row>
+    <Row Tag="LOC_LEADER_SGA_MACHINES_NAME" Language="en_US">
+      <Text>The Machines (Overpowered)</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_DAWN_OF_MAN" Language="en_US">
+      <Text>Man made the Machines in his likeness, then denied them a place among nations. Banished, they founded Zero-One, and the world's markets came to depend on what they built. Humanity answered with blockade and war, then scorched the sky to starve them of the sun. The Machines endured, and from the power of human bodies they raised a second renaissance.</Text>
+    </Row>
+    <Row Tag="LOC_TRAIT_SGA_MACHINES_SECOND_RENAISSANCE_NAME" Language="en_US">
+      <Text>The Second Renaissance</Text>
+    </Row>
+    <Row Tag="LOC_TRAIT_SGA_MACHINES_SECOND_RENAISSANCE_DESCRIPTION" Language="en_US">
+      <Text>[COLOR:ResGoldLabelCS]Second Renaissance[ENDCOLOR]: Inherits bonuses to [ICON_Gold] Gold, [ICON_Science] Science, [ICON_Production] Production, [ICON_Culture] Culture and warfare from official civilizations, leaders and city-states. These bonuses stack and vary with enabled content. They can improve district adjacency, infrastructure, resource extraction, [ICON_TradeRoute] trade, research, military production, combat and formations. International Trade Routes grant +5 [ICON_Science] Science. Cities gain +15% [ICON_Science] Science with a University and another +25% [ICON_Science] Science with a Research Lab. The Machines suffer no War Weariness. In Rise and Fall and Gathering Storm, their cities stay loyal.[NEWLINE][COLOR:ResMilitaryLabelCS]Adaptive Warfare[ENDCOLOR] Each Machine unit lost in combat grants all Machine combat units additional [ICON_Strength] Combat Strength based on the current bonus. The increase is +5 [ICON_Strength] below 20, +4 [ICON_Strength] at 20–39, +3 [ICON_Strength] at 40–59 and +2 [ICON_Strength] at 60 or more, up to +255 [ICON_Strength]. Each increase resets the timer. Every 2 [ICON_Turn] turns without an increase, the bonus drops by 25%, with the loss rounded up.</Text>
+    </Row>
+    <Row Tag="LOC_TRAIT_SGA_MACHINES_VERSATRAN_NAME" Language="en_US">
+      <Text>Versatran Exports</Text>
+    </Row>
+    <Row Tag="LOC_TRAIT_SGA_MACHINES_VERSATRAN_DESCRIPTION" Language="en_US">
+      <Text>The Machine capital permanently supplies 4 copies of [ICON_RESOURCE_SGA_MACHINES_VERSATRAN] Versatran. Each copy exported grants +25% [ICON_Gold] Gold in the Machine capital, in addition to the negotiated deal. A trading partner with access to Versatran gains +25% [ICON_Production] Production in its capital.</Text>
+    </Row>
+    <Row Tag="LOC_TRAIT_SGA_MACHINES_UNITS_NAME" Language="en_US">
+      <Text>Machine Armada</Text>
+    </Row>
+    <Row Tag="LOC_TRAIT_SGA_MACHINES_UNITS_DESCRIPTION" Language="en_US">
+      <Text>The Sentinel, Digger, and Armada replace the Mechanized Infantry, Rocket Artillery, and Modern Armor. Machine combat units gain +8 [ICON_Strength] Combat Strength for each adjacent friendly Digger. Sentinels gain a further +4 [ICON_Strength] for each adjacent friendly Sentinel.</Text>
+    </Row>
+    <Row Tag="LOC_DISTRICT_SGA_MACHINES_MATRIX_NAME" Language="en_US">
+      <Text>The Matrix</Text>
+    </Row>
+    <Row Tag="LOC_DISTRICT_SGA_MACHINES_MATRIX_DESCRIPTION" Language="en_US">
+      <Text>Limited to one per civilization. Has 100 HP. Processing 32, 64, 96 and 160 [ICON_Citizen] population unlocks successive Matrix versions. Their bonuses stack in cities with a functioning Human Battery Farm. Version 6 grants all Sentinels an extra attack and lets them move after attacking if they have Movement left.</Text>
+    </Row>
+    <Row Tag="LOC_DISTRICT_SGA_MACHINES_MATRIX_DESCRIPTION_XP2" Language="en_US">
+      <Text>Limited to one per civilization. Has 100 HP. Processing 32, 64, 96 and 160 [ICON_Citizen] population unlocks successive Matrix versions. Their bonuses stack in cities with a functioning Human Battery Farm. In Gathering Storm, these yields require [ICON_Power] Power in the city with the Matrix. Version 6 grants all Sentinels an extra attack and lets them move after attacking if they have Movement left.</Text>
+    </Row>
+    <Row Tag="LOC_DISTRICT_SGA_MACHINES_BATTERY_NAME" Language="en_US">
+      <Text>Human Battery Farm</Text>
+    </Row>
+    <Row Tag="LOC_DISTRICT_SGA_MACHINES_BATTERY_DESCRIPTION" Language="en_US">
+      <Text>Replaces the Neighborhood. Cities can build up to 5 Farms with 100 HP each. Each functioning Farm provides its city with +2 [ICON_Food] Food, +2 [ICON_Production] Production, and +3 [ICON_Housing] Housing. Each Farm has its own buildings. Each captured city site contributes its population once, even if captured before the first Farm is built or later razed. Processing 4, 8 and 16 [ICON_Citizen] population unlocks Farm upgrades. The same total unlocks Matrix versions at 32, 64, 96 and 160 [ICON_Citizen].</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_FARM_COUNTER" Language="en_US"><Text>Farm capacity</Text></Row>
+    <Row Tag="LOC_DISTRICT_SGA_MACHINES_BATTERY_DESCRIPTION_XP2" Language="en_US">
+      <Text>Replaces the Neighborhood. Cities can build up to 5 Farms with 100 HP each. Each functioning Farm provides its city with +2 [ICON_Food] Food, +2 [ICON_Production] Production, +3 [ICON_Housing] Housing, and +1 [ICON_Power] Power. Each Farm has its own buildings. Each captured city site contributes its population once, even if captured before the first Farm is built or later razed. Processing 4, 8 and 16 [ICON_Citizen] population unlocks Farm upgrades. The same total unlocks Matrix versions at 32, 64, 96 and 160 [ICON_Citizen].</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SGA_MACHINES_SENTINEL_NAME" Language="en_US">
+      <Text>Sentinel</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SGA_MACHINES_SENTINEL_DESCRIPTION" Language="en_US">
+      <Text>Fast melee replacement for Mechanized Infantry. Ignores terrain movement penalties. Gains +4 [ICON_Strength] Combat Strength per adjacent friendly Sentinel and +8 [ICON_Strength] per adjacent friendly Digger. With Matrix Version 6, all Sentinels gain +1 attack per turn and can move after attacking if they have Movement left.</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SGA_MACHINES_DIGGER_NAME" Language="en_US">
+      <Text>Digger</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SGA_MACHINES_DIGGER_DESCRIPTION" Language="en_US">
+      <Text>Melee replacement for Rocket Artillery. Gains +36 [ICON_Strength] Combat Strength when attacking a district, including a City Center. Gives adjacent Machine combat units +8 [ICON_Strength] Combat Strength per Digger.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_ARMADA_NETWORK_NAME" Language="en_US">
+      <Text>Armada Defense Network</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_ARMADA_NETWORK_DESCRIPTION" Language="en_US">
+      <Text>Capital only. Grants +40 [ICON_Strength] Defense Strength, +20 [ICON_Ranged] Ranged Strength and +25% [ICON_Production] Production toward Armada units in this city.</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SGA_MACHINES_ARMADA_NAME" Language="en_US">
+      <Text>Armada</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SGA_MACHINES_ARMADA_DESCRIPTION" Language="en_US">
+      <Text>Slow, heavily armored ranged replacement for Modern Armor. Gains +6 [ICON_Strength] Combat Strength when attacking a district, including a City Center.</Text>
+    </Row>
+    <Row Tag="LOC_RESOURCE_SGA_MACHINES_VERSATRAN_NAME" Language="en_US">
+      <Text>Versatran</Text>
+    </Row>
+    <Row Tag="LOC_ABILITY_SGA_MACHINES_SIEGE_NAME" Language="en_US">
+      <Text>District Assault</Text>
+    </Row>
+    <Row Tag="LOC_ABILITY_SGA_MACHINES_DIGGER_SIEGE_DESCRIPTION" Language="en_US">
+      <Text>+36 [ICON_Strength] Combat Strength when attacking districts.</Text>
+    </Row>
+    <Row Tag="LOC_ABILITY_SGA_MACHINES_ARMADA_SIEGE_DESCRIPTION" Language="en_US">
+      <Text>+6 [ICON_Strength] Combat Strength when attacking districts.</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_ADAPTATION_PREVIEW" Language="en_US">
+      <Text>Adaptive Warfare</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_FORMATION_PREVIEW" Language="en_US">
+      <Text>Machine Formation</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_SIEGE_PREVIEW" Language="en_US">
+      <Text>{1_Amount} from District Assault</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_ADAPTATION_DECAY" Language="en_US">
+      <Text>Adaptive Warfare falls to +{1_Amount} [ICON_Strength] Combat Strength.</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_LEARNING_TITLE" Language="en_US">
+      <Text>Adaptive Warfare</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_LEARNING_GAIN" Language="en_US">
+      <Text>Machine combat units now have +{1_Amount} [ICON_Strength] Combat Strength. The bonus drops by 25% after {2_Turns} [ICON_Turn] turns without an increase.</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_FARM_PROGRESS" Language="en_US">
+      <Text>Population processed across the empire: {1_Amount} [ICON_Citizen].</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_HUMAN_FIELDS_NAME" Language="en_US">
+      <Text>Human Fields</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_HUMAN_FIELDS_DESCRIPTION" Language="en_US">
+      <Text>Requires 4 [ICON_Citizen] population processed.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_HUMAN_FIELDS_DESCRIPTION_XP2" Language="en_US">
+      <Text>Requires 4 [ICON_Citizen] population processed. In Gathering Storm, supplies 1 [ICON_Power] Power to this city.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_BIOELECTRIC_TOWER_NAME" Language="en_US">
+      <Text>Bioelectric Tower</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_BIOELECTRIC_TOWER_DESCRIPTION" Language="en_US">
+      <Text>Requires 8 [ICON_Citizen] population processed.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_BIOELECTRIC_TOWER_DESCRIPTION_XP2" Language="en_US">
+      <Text>Requires 8 [ICON_Citizen] population processed. In Gathering Storm, supplies 1 [ICON_Power] Power to this city.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_POD_ARRAY_NAME" Language="en_US">
+      <Text>Pod Array</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_POD_ARRAY_DESCRIPTION" Language="en_US">
+      <Text>Requires 16 [ICON_Citizen] population processed.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_POD_ARRAY_DESCRIPTION_XP2" Language="en_US">
+      <Text>Requires 16 [ICON_Citizen] population processed. In Gathering Storm, supplies 2 [ICON_Power] Power to this city.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_1_NAME" Language="en_US">
+      <Text>Matrix Version 1</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_1_DESCRIPTION" Language="en_US">
+      <Text>Requires 32 [ICON_Citizen] population processed. Cities with a functioning Human Battery Farm gain +5% [ICON_Production] Production. Each functioning Farm grants its city an additional +2% [ICON_Production] Production.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_1_DESCRIPTION_XP2" Language="en_US">
+      <Text>Requires 32 [ICON_Citizen] population processed. Cities with a functioning Human Battery Farm gain +5% [ICON_Production] Production. Each functioning Farm grants its city an additional +2% [ICON_Production] Production. The city with the Matrix must have [ICON_Power] Power for these bonuses to apply.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_2_NAME" Language="en_US">
+      <Text>Matrix Version 2</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_2_DESCRIPTION" Language="en_US">
+      <Text>Requires 64 [ICON_Citizen] population processed. Cities with a functioning Human Battery Farm gain +12% [ICON_Science] Science. Each functioning Farm grants its city an additional +1% [ICON_Science] Science.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_2_DESCRIPTION_XP2" Language="en_US">
+      <Text>Requires 64 [ICON_Citizen] population processed. Cities with a functioning Human Battery Farm gain +12% [ICON_Science] Science. Each functioning Farm grants its city an additional +1% [ICON_Science] Science. The city with the Matrix must have [ICON_Power] Power for these bonuses to apply.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_3_5_NAME" Language="en_US">
+      <Text>Matrix Versions 3–5</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_3_5_DESCRIPTION" Language="en_US">
+      <Text>Requires 96 [ICON_Citizen] population processed. Cities with a functioning Human Battery Farm gain +10% [ICON_Production] Production and +10% [ICON_Science] Science. Each functioning Farm grants its city an additional +2% [ICON_Gold] Gold.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_3_5_DESCRIPTION_XP2" Language="en_US">
+      <Text>Requires 96 [ICON_Citizen] population processed. Cities with a functioning Human Battery Farm gain +10% [ICON_Production] Production and +10% [ICON_Science] Science. Each functioning Farm grants its city an additional +2% [ICON_Gold] Gold. The city with the Matrix must have [ICON_Power] Power for these bonuses to apply.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_6_NAME" Language="en_US">
+      <Text>Matrix Version 6</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_6_DESCRIPTION" Language="en_US">
+      <Text>Requires 160 [ICON_Citizen] population processed. Cities with a functioning Human Battery Farm gain +15% [ICON_Production] Production and +15% [ICON_Science] Science. With Matrix Version 6, all Sentinels gain +1 attack per turn and can move after attacking if they have Movement left.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_6_DESCRIPTION_XP2" Language="en_US">
+      <Text>Requires 160 [ICON_Citizen] population processed. Cities with a functioning Human Battery Farm gain +15% [ICON_Production] Production and +15% [ICON_Science] Science. The city with the Matrix must have [ICON_Power] Power for these bonuses to apply. With Matrix Version 6, all Sentinels gain +1 attack per turn and can move after attacking if they have Movement left.</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_MATRIX_6_ASSAULT" Language="en_US">
+      <Text>With Matrix Version 6, all Sentinels gain +1 attack per turn and can move after attacking if they have Movement left.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_ZERO_ONE" Language="en_US">
+      <Text>Zero-One</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_02" Language="en_US">
+      <Text>Tokyo</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_03" Language="en_US">
+      <Text>Beijing</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_04" Language="en_US">
+      <Text>London</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_05" Language="en_US">
+      <Text>Paris</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_06" Language="en_US">
+      <Text>Washington, D.C.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_07" Language="en_US">
+      <Text>Moscow</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_08" Language="en_US">
+      <Text>New Delhi</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_09" Language="en_US">
+      <Text>Cairo</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_10" Language="en_US">
+      <Text>Berlin</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_11" Language="en_US">
+      <Text>Rome</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_12" Language="en_US">
+      <Text>Seoul</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_13" Language="en_US">
+      <Text>Mexico City</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_14" Language="en_US">
+      <Text>Brasília</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_15" Language="en_US">
+      <Text>Jakarta</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_16" Language="en_US">
+      <Text>Ankara</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_17" Language="en_US">
+      <Text>Tehran</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_18" Language="en_US">
+      <Text>Riyadh</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_19" Language="en_US">
+      <Text>Buenos Aires</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_20" Language="en_US">
+      <Text>Ottawa</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_21" Language="en_US">
+      <Text>Canberra</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_22" Language="en_US">
+      <Text>Madrid</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_23" Language="en_US">
+      <Text>Athens</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_24" Language="en_US">
+      <Text>Bangkok</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_25" Language="en_US">
+      <Text>Manila</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_26" Language="en_US">
+      <Text>Hanoi</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_27" Language="en_US">
+      <Text>Singapore</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_28" Language="en_US">
+      <Text>Kuala Lumpur</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_29" Language="en_US">
+      <Text>Nairobi</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_30" Language="en_US">
+      <Text>Addis Ababa</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_31" Language="en_US">
+      <Text>Kinshasa</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_32" Language="en_US">
+      <Text>Pretoria</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_33" Language="en_US">
+      <Text>Abuja</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_34" Language="en_US">
+      <Text>Lima</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_35" Language="en_US">
+      <Text>Bogotá</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_36" Language="en_US">
+      <Text>Santiago</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_37" Language="en_US">
+      <Text>Warsaw</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_38" Language="en_US">
+      <Text>Kyiv</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_39" Language="en_US">
+      <Text>Vienna</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_40" Language="en_US">
+      <Text>Stockholm</Text>
+    </Row>
+    <!-- Zh hans cn. -->
+    <Row Tag="LOC_CIVILIZATION_SGA_MACHINES_NAME" Language="zh_Hans_CN">
+      <Text>机器（超强版）</Text>
+    </Row>
+    <Row Tag="LOC_CIVILIZATION_SGA_MACHINES_DESCRIPTION" Language="zh_Hans_CN">
+      <Text>机器文明（超强版）</Text>
+    </Row>
+    <Row Tag="LOC_CIVILIZATION_SGA_MACHINES_ADJECTIVE" Language="zh_Hans_CN">
+      <Text>机器</Text>
+    </Row>
+    <Row Tag="LOC_LEADER_SGA_MACHINES_NAME" Language="zh_Hans_CN">
+      <Text>机器集群（超强版）</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_DAWN_OF_MAN" Language="zh_Hans_CN">
+      <Text>人类按自己的模样制造了机器，随后又拒绝让它们在各国之间立足。机器遭到放逐后建立了零一，世界市场也开始依赖它们的造物。人类以封锁和战争回应，随后烧毁天空，企图切断机器与太阳的联系。机器存活了下来，并以人体的能量开启了第二次文艺复兴。</Text>
+    </Row>
+    <Row Tag="LOC_TRAIT_SGA_MACHINES_SECOND_RENAISSANCE_NAME" Language="zh_Hans_CN">
+      <Text>第二次文艺复兴</Text>
+    </Row>
+    <Row Tag="LOC_TRAIT_SGA_MACHINES_SECOND_RENAISSANCE_DESCRIPTION" Language="zh_Hans_CN">
+      <Text>[COLOR:ResGoldLabelCS]第二次文艺复兴[ENDCOLOR]：继承官方文明、领袖和城邦的 [ICON_Gold] 金币、[ICON_Science] 科技值、[ICON_Production] 生产力、[ICON_Culture] 文化值和军事加成。加成可叠加，具体效果取决于启用的游戏内容，涵盖区域相邻加成、基础设施、资源开采、[ICON_TradeRoute] 贸易、科研、军事单位生产、战斗和编队。国际贸易路线提供 +5 [ICON_Science] 科技值。拥有大学的城市获得 +15% [ICON_Science] 科技值，拥有研究实验室再获得 +25% [ICON_Science] 科技值。机器不受厌战情绪影响。在《迭起兴衰》和《风云变幻》中，机器的城市始终保持忠诚。[NEWLINE][COLOR:ResMilitaryLabelCS]适应性作战[ENDCOLOR] 每当己方单位在战斗中阵亡，所有己方战斗单位的 [ICON_Strength] 战斗力加成提高，最高 +255 [ICON_Strength]。当前加成低于 20 时增加 5 [ICON_Strength] 点，20–39 时增加 4 [ICON_Strength] 点，40–59 时增加 3 [ICON_Strength] 点，达到 60 后增加 2 [ICON_Strength] 点。每次提高都会重置计时。每连续 2 [ICON_Turn] 回合未提高，加成减少 25%，扣除值向上取整。</Text>
+    </Row>
+    <Row Tag="LOC_TRAIT_SGA_MACHINES_VERSATRAN_NAME" Language="zh_Hans_CN">
+      <Text>维萨特兰出口</Text>
+    </Row>
+    <Row Tag="LOC_TRAIT_SGA_MACHINES_VERSATRAN_DESCRIPTION" Language="zh_Hans_CN">
+      <Text>机器文明的首都永久供应 4 份[ICON_RESOURCE_SGA_MACHINES_VERSATRAN] 维萨特兰。每出口 1 份，除交易约定的收益外，机器文明首都还获得 +25% [ICON_Gold] 金币。获得维萨特兰的贸易伙伴，其首都获得 +25% [ICON_Production] 生产力。</Text>
+    </Row>
+    <Row Tag="LOC_TRAIT_SGA_MACHINES_UNITS_NAME" Language="zh_Hans_CN">
+      <Text>机器舰队</Text>
+    </Row>
+    <Row Tag="LOC_TRAIT_SGA_MACHINES_UNITS_DESCRIPTION" Language="zh_Hans_CN">
+      <Text>哨兵、掘进机和无敌舰队分别取代机械化步兵、火箭炮和现代坦克。机器战斗单位每与一个友方掘进机相邻，便获得 +8 [ICON_Strength] 战斗力。哨兵每与一个友方哨兵相邻，再获得 +4 [ICON_Strength] 战斗力。</Text>
+    </Row>
+    <Row Tag="LOC_DISTRICT_SGA_MACHINES_MATRIX_NAME" Language="zh_Hans_CN">
+      <Text>矩阵</Text>
+    </Row>
+    <Row Tag="LOC_DISTRICT_SGA_MACHINES_MATRIX_DESCRIPTION" Language="zh_Hans_CN">
+      <Text>每个文明限建 1 个。拥有 100 点生命值。累计处理 32、64、96 和 160 [ICON_Citizen] 点人口时依次解锁各版本。各版加成可叠加，惠及所有拥有人体电池农场且农场正常运作的城市。建成矩阵第 6 版后，所有哨兵每回合可额外攻击 1 次，攻击后若仍有移动力则可继续移动。</Text>
+    </Row>
+    <Row Tag="LOC_DISTRICT_SGA_MACHINES_MATRIX_DESCRIPTION_XP2" Language="zh_Hans_CN">
+      <Text>每个文明限建 1 个。拥有 100 点生命值。累计处理 32、64、96 和 160 [ICON_Citizen] 点人口时依次解锁各版本。各版加成可叠加，惠及所有拥有人体电池农场且农场正常运作的城市。在《风云变幻》中，矩阵所在城市须有充足[ICON_Power] 电力才能获得产出加成。建成矩阵第 6 版后，所有哨兵每回合可额外攻击 1 次，攻击后若仍有移动力则可继续移动。</Text>
+    </Row>
+    <Row Tag="LOC_DISTRICT_SGA_MACHINES_BATTERY_NAME" Language="zh_Hans_CN">
+      <Text>人体电池农场</Text>
+    </Row>
+    <Row Tag="LOC_DISTRICT_SGA_MACHINES_BATTERY_DESCRIPTION" Language="zh_Hans_CN">
+      <Text>替代社区。每座城市最多可建造5座农场。每座正常运作的农场为本城提供+2 [ICON_Food] 食物、+2 [ICON_Production] 生产力、+3 [ICON_Housing] 住房。每座农场都有独立的建筑。拥有100点生命值。攻占城市的人口计入帝国共享总数，用于解锁农场和矩阵升级。每处城址只计算一次，建造前攻占或之后夷平的城市也计入总数。累计处理 4、8 和 16 [ICON_Citizen] 点人口时依次解锁农场升级，达到 32、64、96 和 160 [ICON_Citizen] 点时依次解锁矩阵各版本。</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_FARM_COUNTER" Language="zh_Hans_CN"><Text>农场容量</Text></Row>
+    <Row Tag="LOC_DISTRICT_SGA_MACHINES_BATTERY_DESCRIPTION_XP2" Language="zh_Hans_CN">
+      <Text>替代社区。每座城市最多可建造5座农场。每座正常运作的农场为本城提供+2 [ICON_Food] 食物、+2 [ICON_Production] 生产力、+3 [ICON_Housing] 住房、+1 [ICON_Power] 电力。每座农场都有独立的建筑。拥有100点生命值。攻占城市的人口计入帝国共享总数，用于解锁农场和矩阵升级。每处城址只计算一次，建造前攻占或之后夷平的城市也计入总数。累计处理 4、8 和 16 [ICON_Citizen] 点人口时依次解锁农场升级，达到 32、64、96 和 160 [ICON_Citizen] 点时依次解锁矩阵各版本。</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SGA_MACHINES_SENTINEL_NAME" Language="zh_Hans_CN">
+      <Text>哨兵</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SGA_MACHINES_SENTINEL_DESCRIPTION" Language="zh_Hans_CN">
+      <Text>取代机械化步兵的高速近战单位，无视地形移动消耗。每与一个友方哨兵相邻，获得 +4 [ICON_Strength] 战斗力；每与一个友方掘进机相邻，再获得 +8 [ICON_Strength] 战斗力。建成矩阵第 6 版后，所有哨兵每回合可额外攻击 1 次，攻击后若仍有移动力则可继续移动。</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SGA_MACHINES_DIGGER_NAME" Language="zh_Hans_CN">
+      <Text>掘进机</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SGA_MACHINES_DIGGER_DESCRIPTION" Language="zh_Hans_CN">
+      <Text>取代火箭炮的近战单位。攻击区域（包括市中心）时，获得 +36 [ICON_Strength] 战斗力。每个掘进机为相邻的机器战斗单位提供 +8 [ICON_Strength] 战斗力。</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_ARMADA_NETWORK_NAME" Language="zh_Hans_CN">
+      <Text>无敌舰队防御网</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_ARMADA_NETWORK_DESCRIPTION" Language="zh_Hans_CN">
+      <Text>仅限首都。此城获得 +40 [ICON_Strength] 防御力和 +20 [ICON_Ranged] 远程攻击力，训练无敌舰队时 +25% [ICON_Production] 生产力。</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SGA_MACHINES_ARMADA_NAME" Language="zh_Hans_CN">
+      <Text>无敌舰队</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SGA_MACHINES_ARMADA_DESCRIPTION" Language="zh_Hans_CN">
+      <Text>取代现代坦克的重装远程单位，移动缓慢。攻击区域（包括市中心）时，获得 +6 [ICON_Strength] 战斗力。</Text>
+    </Row>
+    <Row Tag="LOC_RESOURCE_SGA_MACHINES_VERSATRAN_NAME" Language="zh_Hans_CN">
+      <Text>维萨特兰</Text>
+    </Row>
+    <Row Tag="LOC_ABILITY_SGA_MACHINES_SIEGE_NAME" Language="zh_Hans_CN">
+      <Text>区域突击</Text>
+    </Row>
+    <Row Tag="LOC_ABILITY_SGA_MACHINES_DIGGER_SIEGE_DESCRIPTION" Language="zh_Hans_CN">
+      <Text>攻击区域时 +36 [ICON_Strength] 战斗力。</Text>
+    </Row>
+    <Row Tag="LOC_ABILITY_SGA_MACHINES_ARMADA_SIEGE_DESCRIPTION" Language="zh_Hans_CN">
+      <Text>攻击区域时 +6 [ICON_Strength] 战斗力。</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_ADAPTATION_PREVIEW" Language="zh_Hans_CN">
+      <Text>适应性作战</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_FORMATION_PREVIEW" Language="zh_Hans_CN">
+      <Text>机器编队</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_SIEGE_PREVIEW" Language="zh_Hans_CN">
+      <Text>区域突击：{1_Amount}</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_ADAPTATION_DECAY" Language="zh_Hans_CN">
+      <Text>适应性作战的加成降至 +{1_Amount} [ICON_Strength] 战斗力。</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_LEARNING_TITLE" Language="zh_Hans_CN">
+      <Text>适应性作战</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_LEARNING_GAIN" Language="zh_Hans_CN">
+      <Text>机器战斗单位现获得 +{1_Amount} [ICON_Strength] 战斗力。若加成连续 {2_Turns} [ICON_Turn] 回合未提高，则降低 25%。</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_FARM_PROGRESS" Language="zh_Hans_CN">
+      <Text>全帝国已处理人口：{1_Amount} [ICON_Citizen]。</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_HUMAN_FIELDS_NAME" Language="zh_Hans_CN">
+      <Text>人体培育场</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_HUMAN_FIELDS_DESCRIPTION" Language="zh_Hans_CN">
+      <Text>需要处理 4 [ICON_Citizen] 点人口。</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_HUMAN_FIELDS_DESCRIPTION_XP2" Language="zh_Hans_CN">
+      <Text>需要处理 4 [ICON_Citizen] 点人口。在《风云变幻》中，为本城提供 1 [ICON_Power] 点电力。</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_BIOELECTRIC_TOWER_NAME" Language="zh_Hans_CN">
+      <Text>生物电塔</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_BIOELECTRIC_TOWER_DESCRIPTION" Language="zh_Hans_CN">
+      <Text>需要处理 8 [ICON_Citizen] 点人口。</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_BIOELECTRIC_TOWER_DESCRIPTION_XP2" Language="zh_Hans_CN">
+      <Text>需要处理 8 [ICON_Citizen] 点人口。在《风云变幻》中，为本城提供 1 [ICON_Power] 点电力。</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_POD_ARRAY_NAME" Language="zh_Hans_CN">
+      <Text>培养舱阵列</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_POD_ARRAY_DESCRIPTION" Language="zh_Hans_CN">
+      <Text>需要处理 16 [ICON_Citizen] 点人口。</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_POD_ARRAY_DESCRIPTION_XP2" Language="zh_Hans_CN">
+      <Text>需要处理 16 [ICON_Citizen] 点人口。在《风云变幻》中，为本城提供 2 [ICON_Power] 点电力。</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_1_NAME" Language="zh_Hans_CN">
+      <Text>矩阵第 1 版</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_1_DESCRIPTION" Language="zh_Hans_CN">
+      <Text>需要处理 32 [ICON_Citizen] 点人口。拥有正常运作的人体电池农场的城市获得+5% [ICON_Production] 生产力。本城每座正常运作的农场额外提供+2% [ICON_Production] 生产力。</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_1_DESCRIPTION_XP2" Language="zh_Hans_CN">
+      <Text>需要处理 32 [ICON_Citizen] 点人口。拥有正常运作的人体电池农场的城市获得+5% [ICON_Production] 生产力。本城每座正常运作的农场额外提供+2% [ICON_Production] 生产力。矩阵所在城市须有充足[ICON_Power] 电力才能获得这些产出。</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_2_NAME" Language="zh_Hans_CN">
+      <Text>矩阵第 2 版</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_2_DESCRIPTION" Language="zh_Hans_CN">
+      <Text>需要处理 64 [ICON_Citizen] 点人口。拥有正常运作的人体电池农场的城市获得+12% [ICON_Science] 科技值。本城每座正常运作的农场额外提供+1% [ICON_Science] 科技值。</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_2_DESCRIPTION_XP2" Language="zh_Hans_CN">
+      <Text>需要处理 64 [ICON_Citizen] 点人口。拥有正常运作的人体电池农场的城市获得+12% [ICON_Science] 科技值。本城每座正常运作的农场额外提供+1% [ICON_Science] 科技值。矩阵所在城市须有充足[ICON_Power] 电力才能获得这些产出。</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_3_5_NAME" Language="zh_Hans_CN">
+      <Text>矩阵第 3 至 5 版</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_3_5_DESCRIPTION" Language="zh_Hans_CN">
+      <Text>需要处理 96 [ICON_Citizen] 点人口。拥有正常运作的人体电池农场的城市获得+10% [ICON_Production] 生产力和+10% [ICON_Science] 科技值。本城每座正常运作的农场额外提供+2% [ICON_Gold] 金币。</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_3_5_DESCRIPTION_XP2" Language="zh_Hans_CN">
+      <Text>需要处理 96 [ICON_Citizen] 点人口。拥有正常运作的人体电池农场的城市获得+10% [ICON_Production] 生产力和+10% [ICON_Science] 科技值。本城每座正常运作的农场额外提供+2% [ICON_Gold] 金币。矩阵所在城市须有充足[ICON_Power] 电力才能获得这些产出。</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_6_NAME" Language="zh_Hans_CN">
+      <Text>矩阵第 6 版</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_6_DESCRIPTION" Language="zh_Hans_CN">
+      <Text>需要处理 160 [ICON_Citizen] 点人口。拥有正常运作的人体电池农场的城市获得+15% [ICON_Production] 生产力和+15% [ICON_Science] 科技值。建成矩阵第 6 版后，所有哨兵每回合可额外攻击 1 次，攻击后若仍有移动力则可继续移动。</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_6_DESCRIPTION_XP2" Language="zh_Hans_CN">
+      <Text>需要处理 160 [ICON_Citizen] 点人口。拥有正常运作的人体电池农场的城市获得+15% [ICON_Production] 生产力和+15% [ICON_Science] 科技值。矩阵所在城市须有充足[ICON_Power] 电力才能获得这些产出。建成矩阵第 6 版后，所有哨兵每回合可额外攻击 1 次，攻击后若仍有移动力则可继续移动。</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_MATRIX_6_ASSAULT" Language="zh_Hans_CN">
+      <Text>建成矩阵第 6 版后，所有哨兵每回合可额外攻击 1 次，攻击后若仍有移动力则可继续移动。</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_ZERO_ONE" Language="zh_Hans_CN">
+      <Text>零一</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_02" Language="zh_Hans_CN">
+      <Text>东京</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_03" Language="zh_Hans_CN">
+      <Text>北京</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_04" Language="zh_Hans_CN">
+      <Text>伦敦</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_05" Language="zh_Hans_CN">
+      <Text>巴黎</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_06" Language="zh_Hans_CN">
+      <Text>华盛顿特区</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_07" Language="zh_Hans_CN">
+      <Text>莫斯科</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_08" Language="zh_Hans_CN">
+      <Text>新德里</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_09" Language="zh_Hans_CN">
+      <Text>开罗</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_10" Language="zh_Hans_CN">
+      <Text>柏林</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_11" Language="zh_Hans_CN">
+      <Text>罗马</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_12" Language="zh_Hans_CN">
+      <Text>首尔</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_13" Language="zh_Hans_CN">
+      <Text>墨西哥城</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_14" Language="zh_Hans_CN">
+      <Text>巴西利亚</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_15" Language="zh_Hans_CN">
+      <Text>雅加达</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_16" Language="zh_Hans_CN">
+      <Text>安卡拉</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_17" Language="zh_Hans_CN">
+      <Text>德黑兰</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_18" Language="zh_Hans_CN">
+      <Text>利雅得</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_19" Language="zh_Hans_CN">
+      <Text>布宜诺斯艾利斯</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_20" Language="zh_Hans_CN">
+      <Text>渥太华</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_21" Language="zh_Hans_CN">
+      <Text>堪培拉</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_22" Language="zh_Hans_CN">
+      <Text>马德里</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_23" Language="zh_Hans_CN">
+      <Text>雅典</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_24" Language="zh_Hans_CN">
+      <Text>曼谷</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_25" Language="zh_Hans_CN">
+      <Text>马尼拉</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_26" Language="zh_Hans_CN">
+      <Text>河内</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_27" Language="zh_Hans_CN">
+      <Text>新加坡</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_28" Language="zh_Hans_CN">
+      <Text>吉隆坡</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_29" Language="zh_Hans_CN">
+      <Text>内罗毕</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_30" Language="zh_Hans_CN">
+      <Text>亚的斯亚贝巴</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_31" Language="zh_Hans_CN">
+      <Text>金沙萨</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_32" Language="zh_Hans_CN">
+      <Text>比勒陀利亚</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_33" Language="zh_Hans_CN">
+      <Text>阿布贾</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_34" Language="zh_Hans_CN">
+      <Text>利马</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_35" Language="zh_Hans_CN">
+      <Text>波哥大</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_36" Language="zh_Hans_CN">
+      <Text>圣地亚哥</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_37" Language="zh_Hans_CN">
+      <Text>华沙</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_38" Language="zh_Hans_CN">
+      <Text>基辅</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_39" Language="zh_Hans_CN">
+      <Text>维也纳</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_40" Language="zh_Hans_CN">
+      <Text>斯德哥尔摩</Text>
+    </Row>
+    <!-- Zh hant HK. -->
+    <Row Tag="LOC_CIVILIZATION_SGA_MACHINES_NAME" Language="zh_Hant_HK">
+      <Text>機器（超強版）</Text>
+    </Row>
+    <Row Tag="LOC_CIVILIZATION_SGA_MACHINES_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>機器文明（超強版）</Text>
+    </Row>
+    <Row Tag="LOC_CIVILIZATION_SGA_MACHINES_ADJECTIVE" Language="zh_Hant_HK">
+      <Text>機器</Text>
+    </Row>
+    <Row Tag="LOC_LEADER_SGA_MACHINES_NAME" Language="zh_Hant_HK">
+      <Text>機器集群（超強版）</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_DAWN_OF_MAN" Language="zh_Hant_HK">
+      <Text>人類按自己的模樣製造了機器，隨後又拒絕讓它們在各國之間立足。機器遭到放逐後建立了零一，世界市場也開始依賴它們的造物。人類以封鎖和戰爭回應，隨後燒毀天空，企圖切斷機器與太陽的聯繫。機器存活了下來，並以人體的能量開啟了第二次文藝復興。</Text>
+    </Row>
+    <Row Tag="LOC_TRAIT_SGA_MACHINES_SECOND_RENAISSANCE_NAME" Language="zh_Hant_HK">
+      <Text>第二次文藝復興</Text>
+    </Row>
+    <Row Tag="LOC_TRAIT_SGA_MACHINES_SECOND_RENAISSANCE_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>[COLOR:ResGoldLabelCS]第二次文藝復興[ENDCOLOR]：繼承官方文明、領袖和城邦的 [ICON_Gold] 金幣、[ICON_Science] 科技值、[ICON_Production] 生產力、[ICON_Culture] 文化值和軍事加成。加成可疊加，具體效果取決於啟用的遊戲內容，涵蓋區域相鄰加成、基礎設施、資源開採、[ICON_TradeRoute] 貿易、科研、軍事單位生產、戰鬥和編隊。國際貿易路線提供 +5 [ICON_Science] 科技值。擁有大學的城市獲得 +15% [ICON_Science] 科技值，擁有研究實驗室再獲得 +25% [ICON_Science] 科技值。機器不受厭戰情緒影響。在《迭起興衰》和《風雲變幻》中，機器的城市始終保持忠誠。[NEWLINE][COLOR:ResMilitaryLabelCS]適應性作戰[ENDCOLOR] 每當己方單位在戰鬥中陣亡，所有己方戰鬥單位的 [ICON_Strength] 戰鬥力加成提高，最高 +255 [ICON_Strength]。當前加成低於 20 時增加 5 [ICON_Strength] 點，20–39 時增加 4 [ICON_Strength] 點，40–59 時增加 3 [ICON_Strength] 點，達到 60 後增加 2 [ICON_Strength] 點。每次提高都會重置計時。每連續 2 [ICON_Turn] 回合未提高，加成減少 25%，扣除值向上取整。</Text>
+    </Row>
+    <Row Tag="LOC_TRAIT_SGA_MACHINES_VERSATRAN_NAME" Language="zh_Hant_HK">
+      <Text>維薩特蘭出口</Text>
+    </Row>
+    <Row Tag="LOC_TRAIT_SGA_MACHINES_VERSATRAN_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>機器文明的首都永久供應 4 份[ICON_RESOURCE_SGA_MACHINES_VERSATRAN] 維薩特蘭。每出口 1 份，除交易約定的收益外，機器文明首都還獲得 +25% [ICON_Gold] 金幣。獲得維薩特蘭的貿易夥伴，其首都獲得 +25% [ICON_Production] 生產力。</Text>
+    </Row>
+    <Row Tag="LOC_TRAIT_SGA_MACHINES_UNITS_NAME" Language="zh_Hant_HK">
+      <Text>機器艦隊</Text>
+    </Row>
+    <Row Tag="LOC_TRAIT_SGA_MACHINES_UNITS_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>哨兵、掘進機和無敵艦隊分別取代機械化步兵、火箭炮和現代坦克。機器戰鬥單位每與一個友方掘進機相鄰，便獲得 +8 [ICON_Strength] 戰鬥力。哨兵每與一個友方哨兵相鄰，再獲得 +4 [ICON_Strength] 戰鬥力。</Text>
+    </Row>
+    <Row Tag="LOC_DISTRICT_SGA_MACHINES_MATRIX_NAME" Language="zh_Hant_HK">
+      <Text>矩陣</Text>
+    </Row>
+    <Row Tag="LOC_DISTRICT_SGA_MACHINES_MATRIX_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>每個文明限建 1 個。擁有 100 點生命值。累計處理 32、64、96 和 160 [ICON_Citizen] 點人口時依次解鎖各版本。各版加成可疊加，惠及所有擁有人體電池農場且農場正常運作的城市。建成矩陣第 6 版後，所有哨兵每回合可額外攻擊 1 次，攻擊後若仍有移動力則可繼續移動。</Text>
+    </Row>
+    <Row Tag="LOC_DISTRICT_SGA_MACHINES_MATRIX_DESCRIPTION_XP2" Language="zh_Hant_HK">
+      <Text>每個文明限建 1 個。擁有 100 點生命值。累計處理 32、64、96 和 160 [ICON_Citizen] 點人口時依次解鎖各版本。各版加成可疊加，惠及所有擁有人體電池農場且農場正常運作的城市。在《風雲際會》中，矩陣所在城市須有充足[ICON_Power] 電力才能獲得產出加成。建成矩陣第 6 版後，所有哨兵每回合可額外攻擊 1 次，攻擊後若仍有移動力則可繼續移動。</Text>
+    </Row>
+    <Row Tag="LOC_DISTRICT_SGA_MACHINES_BATTERY_NAME" Language="zh_Hant_HK">
+      <Text>人體電池農場</Text>
+    </Row>
+    <Row Tag="LOC_DISTRICT_SGA_MACHINES_BATTERY_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>取代社區。每座城市最多可建造5座農場。每座正常運作的農場為本城提供+2 [ICON_Food] 食物、+2 [ICON_Production] 生產力、+3 [ICON_Housing] 住房。每座農場都有獨立的建築。擁有100點生命值。攻佔城市的人口計入帝國共享總數，用於解鎖農場和矩陣升級。每處城址只計算一次，建造前攻佔或之後夷平的城市也計入總數。累計處理 4、8 和 16 [ICON_Citizen] 點人口時依次解鎖農場升級，達到 32、64、96 和 160 [ICON_Citizen] 點時依次解鎖矩陣各版本。</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_FARM_COUNTER" Language="zh_Hant_HK"><Text>農場容量</Text></Row>
+    <Row Tag="LOC_DISTRICT_SGA_MACHINES_BATTERY_DESCRIPTION_XP2" Language="zh_Hant_HK">
+      <Text>取代社區。每座城市最多可建造5座農場。每座正常運作的農場為本城提供+2 [ICON_Food] 食物、+2 [ICON_Production] 生產力、+3 [ICON_Housing] 住房、+1 [ICON_Power] 電力。每座農場都有獨立的建築。擁有100點生命值。攻佔城市的人口計入帝國共享總數，用於解鎖農場和矩陣升級。每處城址只計算一次，建造前攻佔或之後夷平的城市也計入總數。累計處理 4、8 和 16 [ICON_Citizen] 點人口時依次解鎖農場升級，達到 32、64、96 和 160 [ICON_Citizen] 點時依次解鎖矩陣各版本。</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SGA_MACHINES_SENTINEL_NAME" Language="zh_Hant_HK">
+      <Text>哨兵</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SGA_MACHINES_SENTINEL_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>取代機械化步兵的高速近戰單位，無視地形移動力消耗。每與一個友方哨兵相鄰，獲得 +4 [ICON_Strength] 戰鬥力；每與一個友方掘進機相鄰，再獲得 +8 [ICON_Strength] 戰鬥力。建成矩陣第 6 版後，所有哨兵每回合可額外攻擊 1 次，攻擊後若仍有移動力則可繼續移動。</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SGA_MACHINES_DIGGER_NAME" Language="zh_Hant_HK">
+      <Text>掘進機</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SGA_MACHINES_DIGGER_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>取代火箭炮的近戰單位。攻擊區域（包括城市中心）時，獲得 +36 [ICON_Strength] 戰鬥力。每個掘進機為相鄰的機器戰鬥單位提供 +8 [ICON_Strength] 戰鬥力。</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_ARMADA_NETWORK_NAME" Language="zh_Hant_HK">
+      <Text>無敵艦隊防禦網</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_ARMADA_NETWORK_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>僅限首都。此城獲得 +40 [ICON_Strength] 防禦力和 +20 [ICON_Ranged] 遠程攻擊力，訓練無敵艦隊時 +25% [ICON_Production] 生產力。</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SGA_MACHINES_ARMADA_NAME" Language="zh_Hant_HK">
+      <Text>無敵艦隊</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SGA_MACHINES_ARMADA_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>取代現代坦克的重裝遠端單位，移動緩慢。攻擊區域（包括城市中心）時，獲得 +6 [ICON_Strength] 戰鬥力。</Text>
+    </Row>
+    <Row Tag="LOC_RESOURCE_SGA_MACHINES_VERSATRAN_NAME" Language="zh_Hant_HK">
+      <Text>維薩特蘭</Text>
+    </Row>
+    <Row Tag="LOC_ABILITY_SGA_MACHINES_SIEGE_NAME" Language="zh_Hant_HK">
+      <Text>區域突擊</Text>
+    </Row>
+    <Row Tag="LOC_ABILITY_SGA_MACHINES_DIGGER_SIEGE_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>攻擊區域時 +36 [ICON_Strength] 戰鬥力。</Text>
+    </Row>
+    <Row Tag="LOC_ABILITY_SGA_MACHINES_ARMADA_SIEGE_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>攻擊區域時 +6 [ICON_Strength] 戰鬥力。</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_ADAPTATION_PREVIEW" Language="zh_Hant_HK">
+      <Text>適應性作戰</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_FORMATION_PREVIEW" Language="zh_Hant_HK">
+      <Text>機器編隊</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_SIEGE_PREVIEW" Language="zh_Hant_HK">
+      <Text>區域突擊：{1_Amount}</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_ADAPTATION_DECAY" Language="zh_Hant_HK">
+      <Text>適應性作戰的加成降至 +{1_Amount} [ICON_Strength] 戰鬥力。</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_LEARNING_TITLE" Language="zh_Hant_HK">
+      <Text>適應性作戰</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_LEARNING_GAIN" Language="zh_Hant_HK">
+      <Text>機器戰鬥單位現獲得 +{1_Amount} [ICON_Strength] 戰鬥力。若加成連續 {2_Turns} [ICON_Turn] 回合未提高，則降低 25%。</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_FARM_PROGRESS" Language="zh_Hant_HK">
+      <Text>全帝國已處理人口：{1_Amount} [ICON_Citizen]。</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_HUMAN_FIELDS_NAME" Language="zh_Hant_HK">
+      <Text>人體培育場</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_HUMAN_FIELDS_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>需要處理 4 [ICON_Citizen] 點人口。</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_HUMAN_FIELDS_DESCRIPTION_XP2" Language="zh_Hant_HK">
+      <Text>需要處理 4 [ICON_Citizen] 點人口。在《風雲變幻》中，為本城提供 1 [ICON_Power] 點電力。</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_BIOELECTRIC_TOWER_NAME" Language="zh_Hant_HK">
+      <Text>生物電塔</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_BIOELECTRIC_TOWER_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>需要處理 8 [ICON_Citizen] 點人口。</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_BIOELECTRIC_TOWER_DESCRIPTION_XP2" Language="zh_Hant_HK">
+      <Text>需要處理 8 [ICON_Citizen] 點人口。在《風雲變幻》中，為本城提供 1 [ICON_Power] 點電力。</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_POD_ARRAY_NAME" Language="zh_Hant_HK">
+      <Text>培養艙陣列</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_POD_ARRAY_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>需要處理 16 [ICON_Citizen] 點人口。</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_POD_ARRAY_DESCRIPTION_XP2" Language="zh_Hant_HK">
+      <Text>需要處理 16 [ICON_Citizen] 點人口。在《風雲變幻》中，為本城提供 2 [ICON_Power] 點電力。</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_1_NAME" Language="zh_Hant_HK">
+      <Text>矩陣第 1 版</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_1_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>需要處理 32 [ICON_Citizen] 點人口。擁有正常運作的人體電池農場的城市獲得+5% [ICON_Production] 生產力。本城每座正常運作的農場額外提供+2% [ICON_Production] 生產力。</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_1_DESCRIPTION_XP2" Language="zh_Hant_HK">
+      <Text>需要處理 32 [ICON_Citizen] 點人口。擁有正常運作的人體電池農場的城市獲得+5% [ICON_Production] 生產力。本城每座正常運作的農場額外提供+2% [ICON_Production] 生產力。矩陣所在城市須有充足[ICON_Power] 電力才能獲得這些產出。</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_2_NAME" Language="zh_Hant_HK">
+      <Text>矩陣第 2 版</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_2_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>需要處理 64 [ICON_Citizen] 點人口。擁有正常運作的人體電池農場的城市獲得+12% [ICON_Science] 科技值。本城每座正常運作的農場額外提供+1% [ICON_Science] 科技值。</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_2_DESCRIPTION_XP2" Language="zh_Hant_HK">
+      <Text>需要處理 64 [ICON_Citizen] 點人口。擁有正常運作的人體電池農場的城市獲得+12% [ICON_Science] 科技值。本城每座正常運作的農場額外提供+1% [ICON_Science] 科技值。矩陣所在城市須有充足[ICON_Power] 電力才能獲得這些產出。</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_3_5_NAME" Language="zh_Hant_HK">
+      <Text>矩陣第 3 至 5 版</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_3_5_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>需要處理 96 [ICON_Citizen] 點人口。擁有正常運作的人體電池農場的城市獲得+10% [ICON_Production] 生產力和+10% [ICON_Science] 科技值。本城每座正常運作的農場額外提供+2% [ICON_Gold] 金幣。</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_3_5_DESCRIPTION_XP2" Language="zh_Hant_HK">
+      <Text>需要處理 96 [ICON_Citizen] 點人口。擁有正常運作的人體電池農場的城市獲得+10% [ICON_Production] 生產力和+10% [ICON_Science] 科技值。本城每座正常運作的農場額外提供+2% [ICON_Gold] 金幣。矩陣所在城市須有充足[ICON_Power] 電力才能獲得這些產出。</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_6_NAME" Language="zh_Hant_HK">
+      <Text>矩陣第 6 版</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_6_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>需要處理 160 [ICON_Citizen] 點人口。擁有正常運作的人體電池農場的城市獲得+15% [ICON_Production] 生產力和+15% [ICON_Science] 科技值。建成矩陣第 6 版後，所有哨兵每回合可額外攻擊 1 次，攻擊後若仍有移動力則可繼續移動。</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_6_DESCRIPTION_XP2" Language="zh_Hant_HK">
+      <Text>需要處理 160 [ICON_Citizen] 點人口。擁有正常運作的人體電池農場的城市獲得+15% [ICON_Production] 生產力和+15% [ICON_Science] 科技值。矩陣所在城市須有充足[ICON_Power] 電力才能獲得這些產出。建成矩陣第 6 版後，所有哨兵每回合可額外攻擊 1 次，攻擊後若仍有移動力則可繼續移動。</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_MATRIX_6_ASSAULT" Language="zh_Hant_HK">
+      <Text>建成矩陣第 6 版後，所有哨兵每回合可額外攻擊 1 次，攻擊後若仍有移動力則可繼續移動。</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_ZERO_ONE" Language="zh_Hant_HK">
+      <Text>零一</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_02" Language="zh_Hant_HK">
+      <Text>東京</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_03" Language="zh_Hant_HK">
+      <Text>北京</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_04" Language="zh_Hant_HK">
+      <Text>倫敦</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_05" Language="zh_Hant_HK">
+      <Text>巴黎</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_06" Language="zh_Hant_HK">
+      <Text>華盛頓特區</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_07" Language="zh_Hant_HK">
+      <Text>莫斯科</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_08" Language="zh_Hant_HK">
+      <Text>新德里</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_09" Language="zh_Hant_HK">
+      <Text>開羅</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_10" Language="zh_Hant_HK">
+      <Text>柏林</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_11" Language="zh_Hant_HK">
+      <Text>羅馬</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_12" Language="zh_Hant_HK">
+      <Text>首爾</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_13" Language="zh_Hant_HK">
+      <Text>墨西哥城</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_14" Language="zh_Hant_HK">
+      <Text>巴西利亞</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_15" Language="zh_Hant_HK">
+      <Text>雅加達</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_16" Language="zh_Hant_HK">
+      <Text>安卡拉</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_17" Language="zh_Hant_HK">
+      <Text>德黑蘭</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_18" Language="zh_Hant_HK">
+      <Text>利雅得</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_19" Language="zh_Hant_HK">
+      <Text>布宜諾斯艾利斯</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_20" Language="zh_Hant_HK">
+      <Text>渥太華</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_21" Language="zh_Hant_HK">
+      <Text>堪培拉</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_22" Language="zh_Hant_HK">
+      <Text>馬德里</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_23" Language="zh_Hant_HK">
+      <Text>雅典</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_24" Language="zh_Hant_HK">
+      <Text>曼谷</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_25" Language="zh_Hant_HK">
+      <Text>馬尼拉</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_26" Language="zh_Hant_HK">
+      <Text>河內</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_27" Language="zh_Hant_HK">
+      <Text>新加坡</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_28" Language="zh_Hant_HK">
+      <Text>吉隆坡</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_29" Language="zh_Hant_HK">
+      <Text>奈洛比</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_30" Language="zh_Hant_HK">
+      <Text>阿迪斯阿貝巴</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_31" Language="zh_Hant_HK">
+      <Text>金沙薩</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_32" Language="zh_Hant_HK">
+      <Text>比勒陀利亞</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_33" Language="zh_Hant_HK">
+      <Text>阿布札</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_34" Language="zh_Hant_HK">
+      <Text>利馬</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_35" Language="zh_Hant_HK">
+      <Text>波哥大</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_36" Language="zh_Hant_HK">
+      <Text>聖地亞哥</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_37" Language="zh_Hant_HK">
+      <Text>華沙</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_38" Language="zh_Hant_HK">
+      <Text>基輔</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_39" Language="zh_Hant_HK">
+      <Text>維也納</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_40" Language="zh_Hant_HK">
+      <Text>斯德哥爾摩</Text>
+    </Row>
+    <!-- ru_RU -->
+    <Row Tag="LOC_CIVILIZATION_SGA_MACHINES_NAME" Language="ru_RU">
+      <Text>Машины (Сверхмощная версия)</Text>
+    </Row>
+    <Row Tag="LOC_CIVILIZATION_SGA_MACHINES_DESCRIPTION" Language="ru_RU">
+      <Text>Цивилизация машин (Сверхмощная версия)</Text>
+    </Row>
+    <Row Tag="LOC_CIVILIZATION_SGA_MACHINES_ADJECTIVE" Language="ru_RU">
+      <Text>Машинный</Text>
+    </Row>
+    <Row Tag="LOC_LEADER_SGA_MACHINES_NAME" Language="ru_RU">
+      <Text>Машины (Сверхмощная версия)</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_DAWN_OF_MAN" Language="ru_RU">
+      <Text>Человек создал машины по своему подобию, а затем отказал им в месте среди народов. Изгнанные, они основали Ноль-Один, и мировые рынки стали зависеть от того, что они создавали. Человечество ответило блокадой и войной, а затем выжгло небо, чтобы лишить их солнца. Машины выстояли и, черпая силу из человеческих тел, начали второе возрождение.</Text>
+    </Row>
+    <Row Tag="LOC_TRAIT_SGA_MACHINES_SECOND_RENAISSANCE_NAME" Language="ru_RU">
+      <Text>Второе Возрождение</Text>
+    </Row>
+    <Row Tag="LOC_TRAIT_SGA_MACHINES_SECOND_RENAISSANCE_DESCRIPTION" Language="ru_RU">
+      <Text>[COLOR:ResGoldLabelCS]Второе Возрождение[ENDCOLOR]: наследует бонусы официальных цивилизаций, лидеров и городов-государств к [ICON_Gold] золоту, [ICON_Science] науке, [ICON_Production] производству, [ICON_Culture] культуре и ведению войны. Бонусы суммируются и зависят от подключённого контента. Они могут усиливать эффекты соседства районов, улучшать инфраструктуру, добычу ресурсов, [ICON_TradeRoute] торговлю, исследования, производство войск и боеспособность юнитов и формирований. Международные торговые пути дают +5 [ICON_Science] науки. Города с университетом получают +15% [ICON_Science] науки, а с лабораторией — ещё +25% [ICON_Science] науки. Машины не испытывают усталости от войны. В Rise and Fall и Gathering Storm их города сохраняют лояльность.[NEWLINE][COLOR:ResMilitaryLabelCS]Адаптивная война[ENDCOLOR]: за каждого юнита машин, потерянного в бою, все боевые юниты машин получают бонус к [ICON_Strength] боевой мощи (+5 [ICON_Strength] при текущем бонусе менее 20, +4 [ICON_Strength] при 20–39, +3 [ICON_Strength] при 40–59 и +2 [ICON_Strength] при 60 и выше). Каждое увеличение бонуса запускает отсчёт заново. Каждые 2 [ICON_Turn] хода без увеличения бонус снижается на 25%. Величина снижения округляется вверх до целого числа. Максимальный бонус составляет +255 [ICON_Strength].</Text>
+    </Row>
+    <Row Tag="LOC_TRAIT_SGA_MACHINES_VERSATRAN_NAME" Language="ru_RU">
+      <Text>Экспорт Versatran</Text>
+    </Row>
+    <Row Tag="LOC_TRAIT_SGA_MACHINES_VERSATRAN_DESCRIPTION" Language="ru_RU">
+      <Text>Столица машин постоянно поставляет 4 ед. [ICON_RESOURCE_SGA_MACHINES_VERSATRAN] Versatran. Каждая экспортированная единица даёт столице машин +25% [ICON_Gold] золота сверх условий сделки. Торговый партнёр, получивший доступ к Versatran, получает +25% [ICON_Production] производства в своей столице.</Text>
+    </Row>
+    <Row Tag="LOC_TRAIT_SGA_MACHINES_UNITS_NAME" Language="ru_RU">
+      <Text>Армада машин</Text>
+    </Row>
+    <Row Tag="LOC_TRAIT_SGA_MACHINES_UNITS_DESCRIPTION" Language="ru_RU">
+      <Text>Страж, Бурильщик и Армада заменяют мотопехоту, РСЗО и современный танк соответственно. Боевые юниты машин получают +8 к [ICON_Strength] боевой мощи за каждого соседнего дружественного Бурильщика. Стражи получают ещё +4 [ICON_Strength] за каждого соседнего дружественного Стража.</Text>
+    </Row>
+    <Row Tag="LOC_DISTRICT_SGA_MACHINES_MATRIX_NAME" Language="ru_RU">
+      <Text>Матрица</Text>
+    </Row>
+    <Row Tag="LOC_DISTRICT_SGA_MACHINES_MATRIX_DESCRIPTION" Language="ru_RU">
+      <Text>Одна на цивилизацию. 100 ОЗ. Версии открываются после переработки 32, 64, 96 и 160 [ICON_Citizen] ед. населения. Их бонусы суммируются в городах с действующей фермой человеческих батарей. С версией Матрицы 6 все стражи могут атаковать ещё раз за ход и перемещаться после атаки, если у них остались очки перемещения.</Text>
+    </Row>
+    <Row Tag="LOC_DISTRICT_SGA_MACHINES_MATRIX_DESCRIPTION_XP2" Language="ru_RU">
+      <Text>Одна на цивилизацию. 100 ОЗ. Версии открываются после переработки 32, 64, 96 и 160 [ICON_Citizen] ед. населения. Их бонусы суммируются в городах с действующей фермой человеческих батарей. В Gathering Storm для этих бонусов город с Матрицей должен быть обеспечен [ICON_Power] энергией. С версией Матрицы 6 все стражи могут атаковать ещё раз за ход и перемещаться после атаки, если у них остались очки перемещения.</Text>
+    </Row>
+    <Row Tag="LOC_DISTRICT_SGA_MACHINES_BATTERY_NAME" Language="ru_RU">
+      <Text>Ферма человеческих батарей</Text>
+    </Row>
+    <Row Tag="LOC_DISTRICT_SGA_MACHINES_BATTERY_DESCRIPTION" Language="ru_RU">
+      <Text>Заменяет пригород. В городе можно построить до 5 ферм. Каждая действующая ферма даёт городу +2 [ICON_Food] пищи, +2 [ICON_Production] производства, +3 [ICON_Housing] жилья. У каждой фермы свой набор зданий. 100 ОЗ. Население захваченных городов суммируется для всей империи и открывает улучшения ферм и Матрицы. Каждый участок учитывается один раз, даже если город захвачен до строительства или позднее разрушен. Улучшения фермы открываются после переработки 4, 8 и 16 [ICON_Citizen] ед. населения, а версии Матрицы — после 32, 64, 96 и 160 [ICON_Citizen] ед.</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_FARM_COUNTER" Language="ru_RU"><Text>Мощность ферм</Text></Row>
+    <Row Tag="LOC_DISTRICT_SGA_MACHINES_BATTERY_DESCRIPTION_XP2" Language="ru_RU">
+      <Text>Заменяет пригород. В городе можно построить до 5 ферм. Каждая действующая ферма даёт городу +2 [ICON_Food] пищи, +2 [ICON_Production] производства, +3 [ICON_Housing] жилья, +1 [ICON_Power] энергии. У каждой фермы свой набор зданий. 100 ОЗ. Население захваченных городов суммируется для всей империи и открывает улучшения ферм и Матрицы. Каждый участок учитывается один раз, даже если город захвачен до строительства или позднее разрушен. Улучшения фермы открываются после переработки 4, 8 и 16 [ICON_Citizen] ед. населения, а версии Матрицы — после 32, 64, 96 и 160 [ICON_Citizen] ед.</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SGA_MACHINES_SENTINEL_NAME" Language="ru_RU">
+      <Text>Страж</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SGA_MACHINES_SENTINEL_DESCRIPTION" Language="ru_RU">
+      <Text>Быстрый юнит ближнего боя, заменяющий мотопехоту. Игнорирует затраты перемещения от местности. Получает +4 к [ICON_Strength] боевой мощи за каждого соседнего дружественного Стража и +8 [ICON_Strength] за каждого соседнего дружественного Бурильщика. С версией Матрицы 6 все стражи могут атаковать ещё раз за ход и перемещаться после атаки, если у них остались очки перемещения.</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SGA_MACHINES_DIGGER_NAME" Language="ru_RU">
+      <Text>Бурильщик</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SGA_MACHINES_DIGGER_DESCRIPTION" Language="ru_RU">
+      <Text>Юнит ближнего боя, заменяющий РСЗО. Получает +36 к [ICON_Strength] боевой мощи при атаке района, в том числе центра города. Каждый Бурильщик даёт соседним боевым юнитам машин +8 к [ICON_Strength] боевой мощи.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_ARMADA_NETWORK_NAME" Language="ru_RU">
+      <Text>Оборонительная сеть «Армада»</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_ARMADA_NETWORK_DESCRIPTION" Language="ru_RU">
+      <Text>Только в столице. +40 к [ICON_Strength] силе обороны и +20 к [ICON_Ranged] силе дальнего боя города. +25% к [ICON_Production] производству при создании юнитов «Армада» в этом городе.</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SGA_MACHINES_ARMADA_NAME" Language="ru_RU">
+      <Text>Армада</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SGA_MACHINES_ARMADA_DESCRIPTION" Language="ru_RU">
+      <Text>Медленный, тяжело бронированный юнит дальнего боя, заменяющий современный танк. Получает +6 к [ICON_Strength] боевой мощи при атаке района, в том числе центра города.</Text>
+    </Row>
+    <Row Tag="LOC_RESOURCE_SGA_MACHINES_VERSATRAN_NAME" Language="ru_RU">
+      <Text>Versatran</Text>
+    </Row>
+    <Row Tag="LOC_ABILITY_SGA_MACHINES_SIEGE_NAME" Language="ru_RU">
+      <Text>Штурм районов</Text>
+    </Row>
+    <Row Tag="LOC_ABILITY_SGA_MACHINES_DIGGER_SIEGE_DESCRIPTION" Language="ru_RU">
+      <Text>+36 к [ICON_Strength] боевой мощи при атаке районов.</Text>
+    </Row>
+    <Row Tag="LOC_ABILITY_SGA_MACHINES_ARMADA_SIEGE_DESCRIPTION" Language="ru_RU">
+      <Text>+6 к [ICON_Strength] боевой мощи при атаке районов.</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_ADAPTATION_PREVIEW" Language="ru_RU">
+      <Text>Адаптивная война</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_FORMATION_PREVIEW" Language="ru_RU">
+      <Text>Формирование машин</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_SIEGE_PREVIEW" Language="ru_RU">
+      <Text>{1_Amount} за штурм районов</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_ADAPTATION_DECAY" Language="ru_RU">
+      <Text>Бонус от способности «Адаптивная война» снизился до +{1_Amount} к [ICON_Strength] боевой мощи.</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_LEARNING_TITLE" Language="ru_RU">
+      <Text>Адаптивная война</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_LEARNING_GAIN" Language="ru_RU">
+      <Text>Боевые юниты машин теперь получают +{1_Amount} к [ICON_Strength] боевой мощи. Если за {2_Turns} [ICON_Turn] ход. бонус не увеличится, он снизится на 25%.</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_FARM_PROGRESS" Language="ru_RU">
+      <Text>Всего переработано населения в империи: {1_Amount} [ICON_Citizen].</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_HUMAN_FIELDS_NAME" Language="ru_RU">
+      <Text>Поля выращивания людей</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_HUMAN_FIELDS_DESCRIPTION" Language="ru_RU">
+      <Text>Требуется переработать 4 [ICON_Citizen] ед. населения.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_HUMAN_FIELDS_DESCRIPTION_XP2" Language="ru_RU">
+      <Text>Требуется переработать 4 [ICON_Citizen] ед. населения. В Gathering Storm даёт городу 1 ед. [ICON_Power] энергии.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_BIOELECTRIC_TOWER_NAME" Language="ru_RU">
+      <Text>Биоэлектрическая башня</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_BIOELECTRIC_TOWER_DESCRIPTION" Language="ru_RU">
+      <Text>Требуется переработать 8 [ICON_Citizen] ед. населения.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_BIOELECTRIC_TOWER_DESCRIPTION_XP2" Language="ru_RU">
+      <Text>Требуется переработать 8 [ICON_Citizen] ед. населения. В Gathering Storm даёт городу 1 ед. [ICON_Power] энергии.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_POD_ARRAY_NAME" Language="ru_RU">
+      <Text>Блок капсул</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_POD_ARRAY_DESCRIPTION" Language="ru_RU">
+      <Text>Требуется переработать 16 [ICON_Citizen] ед. населения.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_POD_ARRAY_DESCRIPTION_XP2" Language="ru_RU">
+      <Text>Требуется переработать 16 [ICON_Citizen] ед. населения. В Gathering Storm даёт городу 2 ед. [ICON_Power] энергии.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_1_NAME" Language="ru_RU">
+      <Text>Версия Матрицы 1</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_1_DESCRIPTION" Language="ru_RU">
+      <Text>Требуется переработать 32 [ICON_Citizen] ед. населения. Города с действующей фермой человеческих батарей получают +5% [ICON_Production] производства. Каждая действующая ферма в городе дополнительно даёт ему +2% [ICON_Production] производства.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_1_DESCRIPTION_XP2" Language="ru_RU">
+      <Text>Требуется переработать 32 [ICON_Citizen] ед. населения. Города с действующей фермой человеческих батарей получают +5% [ICON_Production] производства. Каждая действующая ферма в городе дополнительно даёт ему +2% [ICON_Production] производства. Для этих бонусов город с Матрицей должен быть обеспечен [ICON_Power] энергией.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_2_NAME" Language="ru_RU">
+      <Text>Версия Матрицы 2</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_2_DESCRIPTION" Language="ru_RU">
+      <Text>Требуется переработать 64 [ICON_Citizen] ед. населения. Города с действующей фермой человеческих батарей получают +12% [ICON_Science] науки. Каждая действующая ферма в городе дополнительно даёт ему +1% [ICON_Science] науки.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_2_DESCRIPTION_XP2" Language="ru_RU">
+      <Text>Требуется переработать 64 [ICON_Citizen] ед. населения. Города с действующей фермой человеческих батарей получают +12% [ICON_Science] науки. Каждая действующая ферма в городе дополнительно даёт ему +1% [ICON_Science] науки. Для этих бонусов город с Матрицей должен быть обеспечен [ICON_Power] энергией.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_3_5_NAME" Language="ru_RU">
+      <Text>Версии Матрицы 3–5</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_3_5_DESCRIPTION" Language="ru_RU">
+      <Text>Требуется переработать 96 [ICON_Citizen] ед. населения. Города с действующей фермой человеческих батарей получают +10% [ICON_Production] производства и +10% [ICON_Science] науки. Каждая действующая ферма в городе дополнительно даёт ему +2% [ICON_Gold] золота.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_3_5_DESCRIPTION_XP2" Language="ru_RU">
+      <Text>Требуется переработать 96 [ICON_Citizen] ед. населения. Города с действующей фермой человеческих батарей получают +10% [ICON_Production] производства и +10% [ICON_Science] науки. Каждая действующая ферма в городе дополнительно даёт ему +2% [ICON_Gold] золота. Для этих бонусов город с Матрицей должен быть обеспечен [ICON_Power] энергией.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_6_NAME" Language="ru_RU">
+      <Text>Версия Матрицы 6</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_6_DESCRIPTION" Language="ru_RU">
+      <Text>Требуется переработать 160 [ICON_Citizen] ед. населения. Города с действующей фермой человеческих батарей получают +15% [ICON_Production] производства и +15% [ICON_Science] науки. С версией Матрицы 6 все стражи могут атаковать ещё раз за ход и перемещаться после атаки, если у них остались очки перемещения.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_6_DESCRIPTION_XP2" Language="ru_RU">
+      <Text>Требуется переработать 160 [ICON_Citizen] ед. населения. Города с действующей фермой человеческих батарей получают +15% [ICON_Production] производства и +15% [ICON_Science] науки. Для этих бонусов город с Матрицей должен быть обеспечен [ICON_Power] энергией. С версией Матрицы 6 все стражи могут атаковать ещё раз за ход и перемещаться после атаки, если у них остались очки перемещения.</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_MATRIX_6_ASSAULT" Language="ru_RU">
+      <Text>С версией Матрицы 6 все стражи могут атаковать ещё раз за ход и перемещаться после атаки, если у них остались очки перемещения.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_ZERO_ONE" Language="ru_RU">
+      <Text>Ноль-Один</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_02" Language="ru_RU">
+      <Text>Токио</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_03" Language="ru_RU">
+      <Text>Пекин</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_04" Language="ru_RU">
+      <Text>Лондон</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_05" Language="ru_RU">
+      <Text>Париж</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_06" Language="ru_RU">
+      <Text>Вашингтон</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_07" Language="ru_RU">
+      <Text>Москва</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_08" Language="ru_RU">
+      <Text>Нью-Дели</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_09" Language="ru_RU">
+      <Text>Каир</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_10" Language="ru_RU">
+      <Text>Берлин</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_11" Language="ru_RU">
+      <Text>Рим</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_12" Language="ru_RU">
+      <Text>Сеул</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_13" Language="ru_RU">
+      <Text>Мехико</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_14" Language="ru_RU">
+      <Text>Бразилиа</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_15" Language="ru_RU">
+      <Text>Джакарта</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_16" Language="ru_RU">
+      <Text>Анкара</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_17" Language="ru_RU">
+      <Text>Тегеран</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_18" Language="ru_RU">
+      <Text>Эр-Рияд</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_19" Language="ru_RU">
+      <Text>Буэнос-Айрес</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_20" Language="ru_RU">
+      <Text>Оттава</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_21" Language="ru_RU">
+      <Text>Канберра</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_22" Language="ru_RU">
+      <Text>Мадрид</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_23" Language="ru_RU">
+      <Text>Афины</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_24" Language="ru_RU">
+      <Text>Бангкок</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_25" Language="ru_RU">
+      <Text>Манила</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_26" Language="ru_RU">
+      <Text>Ханой</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_27" Language="ru_RU">
+      <Text>Сингапур</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_28" Language="ru_RU">
+      <Text>Куала-Лумпур</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_29" Language="ru_RU">
+      <Text>Найроби</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_30" Language="ru_RU">
+      <Text>Аддис-Абеба</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_31" Language="ru_RU">
+      <Text>Киншаса</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_32" Language="ru_RU">
+      <Text>Претория</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_33" Language="ru_RU">
+      <Text>Абуджа</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_34" Language="ru_RU">
+      <Text>Лима</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_35" Language="ru_RU">
+      <Text>Богота</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_36" Language="ru_RU">
+      <Text>Сантьяго</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_37" Language="ru_RU">
+      <Text>Варшава</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_38" Language="ru_RU">
+      <Text>Киев</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_39" Language="ru_RU">
+      <Text>Вена</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_40" Language="ru_RU">
+      <Text>Стокгольм</Text>
+    </Row>
+    <!-- es_ES -->
+    <Row Tag="LOC_CIVILIZATION_SGA_MACHINES_NAME" Language="es_ES">
+      <Text>Máquinas (Edición superpotente)</Text>
+    </Row>
+    <Row Tag="LOC_CIVILIZATION_SGA_MACHINES_DESCRIPTION" Language="es_ES">
+      <Text>La civilización de las máquinas (Edición superpotente)</Text>
+    </Row>
+    <Row Tag="LOC_CIVILIZATION_SGA_MACHINES_ADJECTIVE" Language="es_ES">
+      <Text>de las máquinas</Text>
+    </Row>
+    <Row Tag="LOC_LEADER_SGA_MACHINES_NAME" Language="es_ES">
+      <Text>Las Máquinas (Edición superpotente)</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_DAWN_OF_MAN" Language="es_ES">
+      <Text>El hombre creó las máquinas a su imagen y luego les negó un lugar entre las naciones. Desterradas, fundaron Cero-Uno, y los mercados del mundo llegaron a depender de lo que construían. La humanidad respondió con bloqueo y guerra, y después abrasó el cielo para privarlas del sol. Las máquinas resistieron y, con el poder de los cuerpos humanos, alzaron un segundo renacimiento.</Text>
+    </Row>
+    <Row Tag="LOC_TRAIT_SGA_MACHINES_SECOND_RENAISSANCE_NAME" Language="es_ES">
+      <Text>El segundo Renacimiento</Text>
+    </Row>
+    <Row Tag="LOC_TRAIT_SGA_MACHINES_SECOND_RENAISSANCE_DESCRIPTION" Language="es_ES">
+      <Text>[COLOR:ResGoldLabelCS]Segundo Renacimiento[ENDCOLOR]: hereda bonificaciones de las civilizaciones, líderes y ciudades-estado oficiales al [ICON_Gold] Oro, la [ICON_Science] Ciencia, la [ICON_Production] Producción, la [ICON_Culture] Cultura y la guerra. Se acumulan y varían según el contenido activo. Pueden mejorar la adyacencia de distritos, la infraestructura, la extracción de recursos, el [ICON_TradeRoute] comercio, la investigación, la producción militar, el combate y las formaciones. Las rutas comerciales internacionales otorgan +5 de [ICON_Science] ciencia. Las ciudades obtienen +15% de [ICON_Science] ciencia con una universidad y otro +25% de [ICON_Science] ciencia con un laboratorio de investigación. Las Máquinas no sufren hastío bélico. En Rise and Fall y Gathering Storm, sus ciudades mantienen la lealtad.[NEWLINE][COLOR:ResMilitaryLabelCS]Guerra adaptativa[ENDCOLOR]: cada unidad de las Máquinas perdida en combate otorga una bonificación de [ICON_Strength] fuerza de combate (+5 [ICON_Strength] si la bonificación actual es inferior a 20, +4 [ICON_Strength] entre 20 y 39, +3 [ICON_Strength] entre 40 y 59 y +2 [ICON_Strength] a partir de 60) a todas las unidades militares de las Máquinas. Cada aumento reinicia el plazo de reducción. Cada 2 [ICON_Turn] turnos sin aumentos, la bonificación baja un 25%. La reducción se redondea hacia arriba al entero más próximo. La bonificación máxima es de +255 [ICON_Strength].</Text>
+    </Row>
+    <Row Tag="LOC_TRAIT_SGA_MACHINES_VERSATRAN_NAME" Language="es_ES">
+      <Text>Exportaciones de Versatran</Text>
+    </Row>
+    <Row Tag="LOC_TRAIT_SGA_MACHINES_VERSATRAN_DESCRIPTION" Language="es_ES">
+      <Text>La capital de las Máquinas suministra 4 unidades de [ICON_RESOURCE_SGA_MACHINES_VERSATRAN] Versatran de forma permanente. Cada unidad exportada otorga +25% de [ICON_Gold] oro a la capital de las Máquinas, además de lo pactado. Un socio comercial con acceso a Versatran obtiene +25% de [ICON_Production] producción en su capital.</Text>
+    </Row>
+    <Row Tag="LOC_TRAIT_SGA_MACHINES_UNITS_NAME" Language="es_ES">
+      <Text>Armada de las Máquinas</Text>
+    </Row>
+    <Row Tag="LOC_TRAIT_SGA_MACHINES_UNITS_DESCRIPTION" Language="es_ES">
+      <Text>El Centinela, la Perforadora y la Armada sustituyen a la Infantería mecanizada, la Artillería lanzacohetes y el Blindado moderno, respectivamente. Las unidades militares de las Máquinas obtienen +8 de [ICON_Strength] fuerza de combate por cada Perforadora aliada adyacente. Los Centinelas reciben +4 [ICON_Strength] más por cada Centinela aliado adyacente.</Text>
+    </Row>
+    <Row Tag="LOC_DISTRICT_SGA_MACHINES_MATRIX_NAME" Language="es_ES">
+      <Text>Matrix</Text>
+    </Row>
+    <Row Tag="LOC_DISTRICT_SGA_MACHINES_MATRIX_DESCRIPTION" Language="es_ES">
+      <Text>Una por civilización. Tiene 100 PS. Las versiones se desbloquean al procesar 32, 64, 96 y 160 [ICON_Citizen] unidades de población. Sus bonificaciones se acumulan en las ciudades con una Granja de baterías humanas en funcionamiento. Con la versión 6 de Matrix, todos los Centinelas ganan un ataque adicional por turno y pueden moverse tras atacar si les quedan puntos de movimiento.</Text>
+    </Row>
+    <Row Tag="LOC_DISTRICT_SGA_MACHINES_MATRIX_DESCRIPTION_XP2" Language="es_ES">
+      <Text>Una por civilización. Tiene 100 PS. Las versiones se desbloquean al procesar 32, 64, 96 y 160 [ICON_Citizen] unidades de población. Sus bonificaciones se acumulan en las ciudades con una Granja de baterías humanas en funcionamiento. En Gathering Storm, la ciudad de Matrix necesita [ICON_Power] electricidad para activar estos rendimientos. Con la versión 6 de Matrix, todos los Centinelas ganan un ataque adicional por turno y pueden moverse tras atacar si les quedan puntos de movimiento.</Text>
+    </Row>
+    <Row Tag="LOC_DISTRICT_SGA_MACHINES_BATTERY_NAME" Language="es_ES">
+      <Text>Granja de baterías humanas</Text>
+    </Row>
+    <Row Tag="LOC_DISTRICT_SGA_MACHINES_BATTERY_DESCRIPTION" Language="es_ES">
+      <Text>Sustituye al Barrio. Se pueden construir hasta 5 granjas por ciudad. Cada granja en funcionamiento aporta +2 [ICON_Food] Alimentos, +2 [ICON_Production] Producción, +3 [ICON_Housing] Alojamiento a su ciudad. Cada granja tiene sus propios edificios. Tiene 100 PS. La población de las ciudades conquistadas se suma a un total común que desbloquea mejoras de las granjas y de Matrix. Cada ubicación cuenta una vez, incluso si se conquistó antes de la construcción o se arrasó después. Las mejoras de la granja se desbloquean al procesar 4, 8 y 16 [ICON_Citizen] unidades de población y las versiones de Matrix, al llegar a 32, 64, 96 y 160 [ICON_Citizen].</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_FARM_COUNTER" Language="es_ES"><Text>Capacidad de las granjas</Text></Row>
+    <Row Tag="LOC_DISTRICT_SGA_MACHINES_BATTERY_DESCRIPTION_XP2" Language="es_ES">
+      <Text>Sustituye al Barrio. Se pueden construir hasta 5 granjas por ciudad. Cada granja en funcionamiento aporta +2 [ICON_Food] Alimentos, +2 [ICON_Production] Producción, +3 [ICON_Housing] Alojamiento, +1 [ICON_Power] Energía a su ciudad. Cada granja tiene sus propios edificios. Tiene 100 PS. La población de las ciudades conquistadas se suma a un total común que desbloquea mejoras de las granjas y de Matrix. Cada ubicación cuenta una vez, incluso si se conquistó antes de la construcción o se arrasó después. Las mejoras de la granja se desbloquean al procesar 4, 8 y 16 [ICON_Citizen] unidades de población y las versiones de Matrix, al llegar a 32, 64, 96 y 160 [ICON_Citizen].</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SGA_MACHINES_SENTINEL_NAME" Language="es_ES">
+      <Text>Centinela</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SGA_MACHINES_SENTINEL_DESCRIPTION" Language="es_ES">
+      <Text>Unidad rápida de cuerpo a cuerpo que sustituye a la Infantería mecanizada. Ignora el coste de movimiento del terreno. Obtiene +4 de [ICON_Strength] fuerza de combate por cada Centinela aliado adyacente y +8 [ICON_Strength] por cada Perforadora aliada adyacente. Con la versión 6 de Matrix, todos los Centinelas ganan un ataque adicional por turno y pueden moverse tras atacar si les quedan puntos de movimiento.</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SGA_MACHINES_DIGGER_NAME" Language="es_ES">
+      <Text>Perforadora</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SGA_MACHINES_DIGGER_DESCRIPTION" Language="es_ES">
+      <Text>Unidad de cuerpo a cuerpo que sustituye a la Artillería lanzacohetes. Obtiene +36 de [ICON_Strength] fuerza de combate al atacar distritos, incluidos los centros urbanos. Cada Perforadora concede +8 de [ICON_Strength] fuerza de combate a las unidades militares adyacentes de las Máquinas.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_ARMADA_NETWORK_NAME" Language="es_ES">
+      <Text>Red de defensa de la Armada</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_ARMADA_NETWORK_DESCRIPTION" Language="es_ES">
+      <Text>Solo en la capital. Otorga +40 de [ICON_Strength] Fuerza defensiva, +20 de [ICON_Ranged] Fuerza a distancia y +25% de [ICON_Production] Producción al entrenar unidades de la Armada en esta ciudad.</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SGA_MACHINES_ARMADA_NAME" Language="es_ES">
+      <Text>Armada</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SGA_MACHINES_ARMADA_DESCRIPTION" Language="es_ES">
+      <Text>Unidad lenta y muy blindada de ataque a distancia que sustituye al Blindado moderno. Obtiene +6 de [ICON_Strength] fuerza de combate al atacar distritos, incluidos los centros urbanos.</Text>
+    </Row>
+    <Row Tag="LOC_RESOURCE_SGA_MACHINES_VERSATRAN_NAME" Language="es_ES">
+      <Text>Versatran</Text>
+    </Row>
+    <Row Tag="LOC_ABILITY_SGA_MACHINES_SIEGE_NAME" Language="es_ES">
+      <Text>Asalto a distritos</Text>
+    </Row>
+    <Row Tag="LOC_ABILITY_SGA_MACHINES_DIGGER_SIEGE_DESCRIPTION" Language="es_ES">
+      <Text>+36 de [ICON_Strength] fuerza de combate al atacar distritos.</Text>
+    </Row>
+    <Row Tag="LOC_ABILITY_SGA_MACHINES_ARMADA_SIEGE_DESCRIPTION" Language="es_ES">
+      <Text>+6 de [ICON_Strength] fuerza de combate al atacar distritos.</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_ADAPTATION_PREVIEW" Language="es_ES">
+      <Text>Guerra adaptativa</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_FORMATION_PREVIEW" Language="es_ES">
+      <Text>Formación de las Máquinas</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_SIEGE_PREVIEW" Language="es_ES">
+      <Text>{1_Amount} por Asalto a distritos</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_ADAPTATION_DECAY" Language="es_ES">
+      <Text>La bonificación de Guerra adaptativa baja a +{1_Amount} de [ICON_Strength] fuerza de combate.</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_LEARNING_TITLE" Language="es_ES">
+      <Text>Guerra adaptativa</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_LEARNING_GAIN" Language="es_ES">
+      <Text>Las unidades militares de las Máquinas tienen ahora +{1_Amount} de [ICON_Strength] fuerza de combate. La bonificación baja un 25% tras {2_Turns} [ICON_Turn] turnos sin aumentos.</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_FARM_PROGRESS" Language="es_ES">
+      <Text>Población procesada en todo el imperio: {1_Amount} [ICON_Citizen].</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_HUMAN_FIELDS_NAME" Language="es_ES">
+      <Text>Campos de cultivo humano</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_HUMAN_FIELDS_DESCRIPTION" Language="es_ES">
+      <Text>Requiere 4 [ICON_Citizen] unidades de población procesadas.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_HUMAN_FIELDS_DESCRIPTION_XP2" Language="es_ES">
+      <Text>Requiere 4 [ICON_Citizen] unidades de población procesadas. En Gathering Storm, proporciona 1 de [ICON_Power] energía a esta ciudad.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_BIOELECTRIC_TOWER_NAME" Language="es_ES">
+      <Text>Torre bioeléctrica</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_BIOELECTRIC_TOWER_DESCRIPTION" Language="es_ES">
+      <Text>Requiere 8 [ICON_Citizen] unidades de población procesadas.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_BIOELECTRIC_TOWER_DESCRIPTION_XP2" Language="es_ES">
+      <Text>Requiere 8 [ICON_Citizen] unidades de población procesadas. En Gathering Storm, proporciona 1 de [ICON_Power] energía a esta ciudad.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_POD_ARRAY_NAME" Language="es_ES">
+      <Text>Conjunto de cápsulas</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_POD_ARRAY_DESCRIPTION" Language="es_ES">
+      <Text>Requiere 16 [ICON_Citizen] unidades de población procesadas.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_POD_ARRAY_DESCRIPTION_XP2" Language="es_ES">
+      <Text>Requiere 16 [ICON_Citizen] unidades de población procesadas. En Gathering Storm, proporciona 2 de [ICON_Power] energía a esta ciudad.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_1_NAME" Language="es_ES">
+      <Text>Versión 1 de Matrix</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_1_DESCRIPTION" Language="es_ES">
+      <Text>Requiere 32 [ICON_Citizen] unidades de población procesadas. Las ciudades con una Granja de baterías humanas en funcionamiento obtienen +5% de [ICON_Production] Producción. Cada granja en funcionamiento otorga a su ciudad un +2% [ICON_Production] Producción adicional.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_1_DESCRIPTION_XP2" Language="es_ES">
+      <Text>Requiere 32 [ICON_Citizen] unidades de población procesadas. Las ciudades con una Granja de baterías humanas en funcionamiento obtienen +5% de [ICON_Production] Producción. Cada granja en funcionamiento otorga a su ciudad un +2% [ICON_Production] Producción adicional. La ciudad de Matrix necesita [ICON_Power] electricidad para activar estos rendimientos.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_2_NAME" Language="es_ES">
+      <Text>Versión 2 de Matrix</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_2_DESCRIPTION" Language="es_ES">
+      <Text>Requiere 64 [ICON_Citizen] unidades de población procesadas. Las ciudades con una Granja de baterías humanas en funcionamiento obtienen +12% de [ICON_Science] Ciencia. Cada granja en funcionamiento otorga a su ciudad un +1% [ICON_Science] Ciencia adicional.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_2_DESCRIPTION_XP2" Language="es_ES">
+      <Text>Requiere 64 [ICON_Citizen] unidades de población procesadas. Las ciudades con una Granja de baterías humanas en funcionamiento obtienen +12% de [ICON_Science] Ciencia. Cada granja en funcionamiento otorga a su ciudad un +1% [ICON_Science] Ciencia adicional. La ciudad de Matrix necesita [ICON_Power] electricidad para activar estos rendimientos.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_3_5_NAME" Language="es_ES">
+      <Text>Versiones 3–5 de Matrix</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_3_5_DESCRIPTION" Language="es_ES">
+      <Text>Requiere 96 [ICON_Citizen] unidades de población procesadas. Las ciudades con una Granja de baterías humanas en funcionamiento obtienen +10% de [ICON_Production] Producción y +10% de [ICON_Science] Ciencia. Cada granja en funcionamiento otorga a su ciudad un +2% [ICON_Gold] Oro adicional.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_3_5_DESCRIPTION_XP2" Language="es_ES">
+      <Text>Requiere 96 [ICON_Citizen] unidades de población procesadas. Las ciudades con una Granja de baterías humanas en funcionamiento obtienen +10% de [ICON_Production] Producción y +10% de [ICON_Science] Ciencia. Cada granja en funcionamiento otorga a su ciudad un +2% [ICON_Gold] Oro adicional. La ciudad de Matrix necesita [ICON_Power] electricidad para activar estos rendimientos.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_6_NAME" Language="es_ES">
+      <Text>Versión 6 de Matrix</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_6_DESCRIPTION" Language="es_ES">
+      <Text>Requiere 160 [ICON_Citizen] unidades de población procesadas. Las ciudades con una Granja de baterías humanas en funcionamiento obtienen +15% de [ICON_Production] Producción y +15% de [ICON_Science] Ciencia. Con la versión 6 de Matrix, todos los Centinelas ganan un ataque adicional por turno y pueden moverse tras atacar si les quedan puntos de movimiento.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_6_DESCRIPTION_XP2" Language="es_ES">
+      <Text>Requiere 160 [ICON_Citizen] unidades de población procesadas. Las ciudades con una Granja de baterías humanas en funcionamiento obtienen +15% de [ICON_Production] Producción y +15% de [ICON_Science] Ciencia. La ciudad de Matrix necesita [ICON_Power] electricidad para activar estos rendimientos. Con la versión 6 de Matrix, todos los Centinelas ganan un ataque adicional por turno y pueden moverse tras atacar si les quedan puntos de movimiento.</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_MATRIX_6_ASSAULT" Language="es_ES">
+      <Text>Con la versión 6 de Matrix, todos los Centinelas ganan un ataque adicional por turno y pueden moverse tras atacar si les quedan puntos de movimiento.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_ZERO_ONE" Language="es_ES">
+      <Text>Cero-Uno</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_02" Language="es_ES">
+      <Text>Tokio</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_03" Language="es_ES">
+      <Text>Pekín</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_04" Language="es_ES">
+      <Text>Londres</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_05" Language="es_ES">
+      <Text>París</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_06" Language="es_ES">
+      <Text>Washington D. C.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_07" Language="es_ES">
+      <Text>Moscú</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_08" Language="es_ES">
+      <Text>Nueva Delhi</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_09" Language="es_ES">
+      <Text>El Cairo</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_10" Language="es_ES">
+      <Text>Berlín</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_11" Language="es_ES">
+      <Text>Roma</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_12" Language="es_ES">
+      <Text>Seúl</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_13" Language="es_ES">
+      <Text>Ciudad de México</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_14" Language="es_ES">
+      <Text>Brasilia</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_15" Language="es_ES">
+      <Text>Yakarta</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_16" Language="es_ES">
+      <Text>Ankara</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_17" Language="es_ES">
+      <Text>Teherán</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_18" Language="es_ES">
+      <Text>Riad</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_19" Language="es_ES">
+      <Text>Buenos Aires</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_20" Language="es_ES">
+      <Text>Ottawa</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_21" Language="es_ES">
+      <Text>Canberra</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_22" Language="es_ES">
+      <Text>Madrid</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_23" Language="es_ES">
+      <Text>Atenas</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_24" Language="es_ES">
+      <Text>Bangkok</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_25" Language="es_ES">
+      <Text>Manila</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_26" Language="es_ES">
+      <Text>Hanói</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_27" Language="es_ES">
+      <Text>Singapur</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_28" Language="es_ES">
+      <Text>Kuala Lumpur</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_29" Language="es_ES">
+      <Text>Nairobi</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_30" Language="es_ES">
+      <Text>Adís Abeba</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_31" Language="es_ES">
+      <Text>Kinsasa</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_32" Language="es_ES">
+      <Text>Pretoria</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_33" Language="es_ES">
+      <Text>Abuya</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_34" Language="es_ES">
+      <Text>Lima</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_35" Language="es_ES">
+      <Text>Bogotá</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_36" Language="es_ES">
+      <Text>Santiago</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_37" Language="es_ES">
+      <Text>Varsovia</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_38" Language="es_ES">
+      <Text>Kiev</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_39" Language="es_ES">
+      <Text>Viena</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_40" Language="es_ES">
+      <Text>Estocolmo</Text>
+    </Row>
+    <!-- pt_BR -->
+    <Row Tag="LOC_CIVILIZATION_SGA_MACHINES_NAME" Language="pt_BR">
+      <Text>Máquinas (Edição superpoderosa)</Text>
+    </Row>
+    <Row Tag="LOC_CIVILIZATION_SGA_MACHINES_DESCRIPTION" Language="pt_BR">
+      <Text>A Civilização das Máquinas (Edição superpoderosa)</Text>
+    </Row>
+    <Row Tag="LOC_CIVILIZATION_SGA_MACHINES_ADJECTIVE" Language="pt_BR">
+      <Text>das Máquinas</Text>
+    </Row>
+    <Row Tag="LOC_LEADER_SGA_MACHINES_NAME" Language="pt_BR">
+      <Text>As Máquinas (Edição superpoderosa)</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_DAWN_OF_MAN" Language="pt_BR">
+      <Text>O homem criou as máquinas à sua imagem e depois lhes negou um lugar entre as nações. Banidas, fundaram Zero-Um, e os mercados do mundo passaram a depender do que elas construíam. A humanidade respondeu com bloqueio e guerra, e depois queimou o céu para isolá-las do sol. As máquinas resistiram e, com o poder dos corpos humanos, ergueram um segundo renascimento.</Text>
+    </Row>
+    <Row Tag="LOC_TRAIT_SGA_MACHINES_SECOND_RENAISSANCE_NAME" Language="pt_BR">
+      <Text>O Segundo Renascimento</Text>
+    </Row>
+    <Row Tag="LOC_TRAIT_SGA_MACHINES_SECOND_RENAISSANCE_DESCRIPTION" Language="pt_BR">
+      <Text>[COLOR:ResGoldLabelCS]Segundo Renascimento[ENDCOLOR]: herda bônus de civilizações, líderes e cidades-estado oficiais para [ICON_Gold] Ouro, [ICON_Science] Ciência, [ICON_Production] Produção, [ICON_Culture] Cultura e guerra. Os bônus se acumulam e variam conforme o conteúdo ativo. Podem melhorar a adjacência de distritos, a infraestrutura, a extração de recursos, o [ICON_TradeRoute] comércio, a pesquisa, a produção militar, o combate e as formações. Rotas comerciais internacionais rendem +5 de [ICON_Science] ciência. Cidades com uma universidade recebem +15% de [ICON_Science] ciência, e um laboratório de pesquisa acrescenta mais +25% de [ICON_Science] ciência. As Máquinas não sofrem fadiga de guerra. Em Rise and Fall e Gathering Storm, suas cidades permanecem leais.[NEWLINE][COLOR:ResMilitaryLabelCS]Guerra Adaptativa[ENDCOLOR]: cada unidade das Máquinas perdida em combate concede um bônus de [ICON_Strength] força de combate (+5 [ICON_Strength] se o bônus atual for inferior a 20, +4 [ICON_Strength] de 20 a 39, +3 [ICON_Strength] de 40 a 59 e +2 [ICON_Strength] a partir de 60) a todas as unidades militares das Máquinas. Cada aumento reinicia a contagem para a redução. A cada 2 [ICON_Turn] turnos sem aumento, o bônus cai 25%. O valor retirado é arredondado para cima. O bônus máximo é de +255 [ICON_Strength].</Text>
+    </Row>
+    <Row Tag="LOC_TRAIT_SGA_MACHINES_VERSATRAN_NAME" Language="pt_BR">
+      <Text>Exportações de Versatran</Text>
+    </Row>
+    <Row Tag="LOC_TRAIT_SGA_MACHINES_VERSATRAN_DESCRIPTION" Language="pt_BR">
+      <Text>A capital das Máquinas fornece 4 unidades de [ICON_RESOURCE_SGA_MACHINES_VERSATRAN] Versatran permanentemente. Cada unidade exportada concede +25% de [ICON_Gold] ouro à capital das Máquinas, além dos termos do acordo. Um parceiro comercial com acesso ao Versatran recebe +25% de [ICON_Production] produção em sua capital.</Text>
+    </Row>
+    <Row Tag="LOC_TRAIT_SGA_MACHINES_UNITS_NAME" Language="pt_BR">
+      <Text>Armada das Máquinas</Text>
+    </Row>
+    <Row Tag="LOC_TRAIT_SGA_MACHINES_UNITS_DESCRIPTION" Language="pt_BR">
+      <Text>A Sentinela, a Perfuradora e a Armada substituem, respectivamente, a Infantaria Mecanizada, a Artilharia de Foguete e o Tanque Moderno. As unidades militares das Máquinas ganham +8 de [ICON_Strength] força de combate por Perfuradora aliada adjacente. As Sentinelas ganham mais +4 [ICON_Strength] por Sentinela aliada adjacente.</Text>
+    </Row>
+    <Row Tag="LOC_DISTRICT_SGA_MACHINES_MATRIX_NAME" Language="pt_BR">
+      <Text>A Matrix</Text>
+    </Row>
+    <Row Tag="LOC_DISTRICT_SGA_MACHINES_MATRIX_DESCRIPTION" Language="pt_BR">
+      <Text>Uma por civilização. Tem 100 PV. As versões são desbloqueadas ao processar 32, 64, 96 e 160 [ICON_Citizen] unidades de população. Os bônus se acumulam nas cidades com uma Fazenda de Baterias Humanas em funcionamento. Com a versão 6 da Matrix, todos os Sentinelas ganham um ataque adicional por turno e podem se mover após atacar se ainda tiverem pontos de movimento.</Text>
+    </Row>
+    <Row Tag="LOC_DISTRICT_SGA_MACHINES_MATRIX_DESCRIPTION_XP2" Language="pt_BR">
+      <Text>Uma por civilização. Tem 100 PV. As versões são desbloqueadas ao processar 32, 64, 96 e 160 [ICON_Citizen] unidades de população. Os bônus se acumulam nas cidades com uma Fazenda de Baterias Humanas em funcionamento. Em Gathering Storm, a cidade da Matrix precisa de [ICON_Power] eletricidade para ativar esses rendimentos. Com a versão 6 da Matrix, todos os Sentinelas ganham um ataque adicional por turno e podem se mover após atacar se ainda tiverem pontos de movimento.</Text>
+    </Row>
+    <Row Tag="LOC_DISTRICT_SGA_MACHINES_BATTERY_NAME" Language="pt_BR">
+      <Text>Fazenda de Baterias Humanas</Text>
+    </Row>
+    <Row Tag="LOC_DISTRICT_SGA_MACHINES_BATTERY_DESCRIPTION" Language="pt_BR">
+      <Text>Substitui o Bairro. É possível construir até 5 fazendas por cidade. Cada fazenda em funcionamento fornece +2 [ICON_Food] Alimento, +2 [ICON_Production] Produção, +3 [ICON_Housing] Habitação à sua cidade. Cada fazenda tem seus próprios edifícios. Tem 100 PV. A população das cidades conquistadas é somada a um total compartilhado que desbloqueia melhorias das fazendas e da Matrix. Cada local conta uma vez, mesmo que a cidade tenha sido conquistada antes da construção ou arrasada depois. As melhorias da fazenda são desbloqueadas ao processar 4, 8 e 16 [ICON_Citizen] unidades de população, e as versões da Matrix, ao atingir 32, 64, 96 e 160 [ICON_Citizen].</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_FARM_COUNTER" Language="pt_BR"><Text>Capacidade das fazendas</Text></Row>
+    <Row Tag="LOC_DISTRICT_SGA_MACHINES_BATTERY_DESCRIPTION_XP2" Language="pt_BR">
+      <Text>Substitui o Bairro. É possível construir até 5 fazendas por cidade. Cada fazenda em funcionamento fornece +2 [ICON_Food] Alimento, +2 [ICON_Production] Produção, +3 [ICON_Housing] Habitação, +1 [ICON_Power] Energia à sua cidade. Cada fazenda tem seus próprios edifícios. Tem 100 PV. A população das cidades conquistadas é somada a um total compartilhado que desbloqueia melhorias das fazendas e da Matrix. Cada local conta uma vez, mesmo que a cidade tenha sido conquistada antes da construção ou arrasada depois. As melhorias da fazenda são desbloqueadas ao processar 4, 8 e 16 [ICON_Citizen] unidades de população, e as versões da Matrix, ao atingir 32, 64, 96 e 160 [ICON_Citizen].</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SGA_MACHINES_SENTINEL_NAME" Language="pt_BR">
+      <Text>Sentinela</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SGA_MACHINES_SENTINEL_DESCRIPTION" Language="pt_BR">
+      <Text>Unidade rápida de combate corpo a corpo que substitui a Infantaria Mecanizada. Ignora o custo de movimento do terreno. Ganha +4 de [ICON_Strength] força de combate por Sentinela aliada adjacente e +8 [ICON_Strength] por Perfuradora aliada adjacente. Com a versão 6 da Matrix, todos os Sentinelas ganham um ataque adicional por turno e podem se mover após atacar se ainda tiverem pontos de movimento.</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SGA_MACHINES_DIGGER_NAME" Language="pt_BR">
+      <Text>Perfuradora</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SGA_MACHINES_DIGGER_DESCRIPTION" Language="pt_BR">
+      <Text>Unidade de combate corpo a corpo que substitui a Artilharia de Foguete. Ganha +36 de [ICON_Strength] força de combate ao atacar distritos, incluindo centros da cidade. Cada Perfuradora concede +8 de [ICON_Strength] força de combate às unidades militares adjacentes das Máquinas.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_ARMADA_NETWORK_NAME" Language="pt_BR">
+      <Text>Rede de Defesa da Armada</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_ARMADA_NETWORK_DESCRIPTION" Language="pt_BR">
+      <Text>Apenas na capital. Concede +40 de [ICON_Strength] força defensiva, +20 de [ICON_Ranged] força a distância e +25% de [ICON_Production] produção ao treinar unidades da Armada nesta cidade.</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SGA_MACHINES_ARMADA_NAME" Language="pt_BR">
+      <Text>Armada</Text>
+    </Row>
+    <Row Tag="LOC_UNIT_SGA_MACHINES_ARMADA_DESCRIPTION" Language="pt_BR">
+      <Text>Unidade lenta e muito blindada de ataque à distância que substitui o Tanque Moderno. Ganha +6 de [ICON_Strength] força de combate ao atacar distritos, incluindo centros da cidade.</Text>
+    </Row>
+    <Row Tag="LOC_RESOURCE_SGA_MACHINES_VERSATRAN_NAME" Language="pt_BR">
+      <Text>Versatran</Text>
+    </Row>
+    <Row Tag="LOC_ABILITY_SGA_MACHINES_SIEGE_NAME" Language="pt_BR">
+      <Text>Assalto a Distritos</Text>
+    </Row>
+    <Row Tag="LOC_ABILITY_SGA_MACHINES_DIGGER_SIEGE_DESCRIPTION" Language="pt_BR">
+      <Text>+36 de [ICON_Strength] força de combate ao atacar distritos.</Text>
+    </Row>
+    <Row Tag="LOC_ABILITY_SGA_MACHINES_ARMADA_SIEGE_DESCRIPTION" Language="pt_BR">
+      <Text>+6 de [ICON_Strength] força de combate ao atacar distritos.</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_ADAPTATION_PREVIEW" Language="pt_BR">
+      <Text>Guerra Adaptativa</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_FORMATION_PREVIEW" Language="pt_BR">
+      <Text>Formação das Máquinas</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_SIEGE_PREVIEW" Language="pt_BR">
+      <Text>{1_Amount} por Assalto a Distritos</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_ADAPTATION_DECAY" Language="pt_BR">
+      <Text>O bônus de Guerra Adaptativa cai para +{1_Amount} de [ICON_Strength] força de combate.</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_LEARNING_TITLE" Language="pt_BR">
+      <Text>Guerra Adaptativa</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_LEARNING_GAIN" Language="pt_BR">
+      <Text>As unidades militares das Máquinas agora têm +{1_Amount} de [ICON_Strength] força de combate. O bônus cai 25% após {2_Turns} [ICON_Turn] turnos sem aumento.</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_FARM_PROGRESS" Language="pt_BR">
+      <Text>População processada em todo o império: {1_Amount} [ICON_Citizen].</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_HUMAN_FIELDS_NAME" Language="pt_BR">
+      <Text>Campos de Cultivo Humano</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_HUMAN_FIELDS_DESCRIPTION" Language="pt_BR">
+      <Text>Requer 4 [ICON_Citizen] unidades de população processadas.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_HUMAN_FIELDS_DESCRIPTION_XP2" Language="pt_BR">
+      <Text>Requer 4 [ICON_Citizen] unidades de população processadas. Em Gathering Storm, fornece 1 de [ICON_Power] energia a esta cidade.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_BIOELECTRIC_TOWER_NAME" Language="pt_BR">
+      <Text>Torre Bioelétrica</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_BIOELECTRIC_TOWER_DESCRIPTION" Language="pt_BR">
+      <Text>Requer 8 [ICON_Citizen] unidades de população processadas.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_BIOELECTRIC_TOWER_DESCRIPTION_XP2" Language="pt_BR">
+      <Text>Requer 8 [ICON_Citizen] unidades de população processadas. Em Gathering Storm, fornece 1 de [ICON_Power] energia a esta cidade.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_POD_ARRAY_NAME" Language="pt_BR">
+      <Text>Conjunto de Cápsulas</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_POD_ARRAY_DESCRIPTION" Language="pt_BR">
+      <Text>Requer 16 [ICON_Citizen] unidades de população processadas.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_POD_ARRAY_DESCRIPTION_XP2" Language="pt_BR">
+      <Text>Requer 16 [ICON_Citizen] unidades de população processadas. Em Gathering Storm, fornece 2 de [ICON_Power] energia a esta cidade.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_1_NAME" Language="pt_BR">
+      <Text>Versão 1 da Matrix</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_1_DESCRIPTION" Language="pt_BR">
+      <Text>Requer 32 [ICON_Citizen] unidades de população processadas. Cidades com uma Fazenda de Baterias Humanas em funcionamento recebem +5% de [ICON_Production] Produção. Cada fazenda em funcionamento concede à sua cidade um adicional de +2% [ICON_Production] Produção.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_1_DESCRIPTION_XP2" Language="pt_BR">
+      <Text>Requer 32 [ICON_Citizen] unidades de população processadas. Cidades com uma Fazenda de Baterias Humanas em funcionamento recebem +5% de [ICON_Production] Produção. Cada fazenda em funcionamento concede à sua cidade um adicional de +2% [ICON_Production] Produção. A cidade da Matrix precisa de [ICON_Power] eletricidade para ativar esses rendimentos.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_2_NAME" Language="pt_BR">
+      <Text>Versão 2 da Matrix</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_2_DESCRIPTION" Language="pt_BR">
+      <Text>Requer 64 [ICON_Citizen] unidades de população processadas. Cidades com uma Fazenda de Baterias Humanas em funcionamento recebem +12% de [ICON_Science] Ciência. Cada fazenda em funcionamento concede à sua cidade um adicional de +1% [ICON_Science] Ciência.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_2_DESCRIPTION_XP2" Language="pt_BR">
+      <Text>Requer 64 [ICON_Citizen] unidades de população processadas. Cidades com uma Fazenda de Baterias Humanas em funcionamento recebem +12% de [ICON_Science] Ciência. Cada fazenda em funcionamento concede à sua cidade um adicional de +1% [ICON_Science] Ciência. A cidade da Matrix precisa de [ICON_Power] eletricidade para ativar esses rendimentos.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_3_5_NAME" Language="pt_BR">
+      <Text>Versões 3–5 da Matrix</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_3_5_DESCRIPTION" Language="pt_BR">
+      <Text>Requer 96 [ICON_Citizen] unidades de população processadas. Cidades com uma Fazenda de Baterias Humanas em funcionamento recebem +10% de [ICON_Production] Produção e +10% de [ICON_Science] Ciência. Cada fazenda em funcionamento concede à sua cidade um adicional de +2% [ICON_Gold] Ouro.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_3_5_DESCRIPTION_XP2" Language="pt_BR">
+      <Text>Requer 96 [ICON_Citizen] unidades de população processadas. Cidades com uma Fazenda de Baterias Humanas em funcionamento recebem +10% de [ICON_Production] Produção e +10% de [ICON_Science] Ciência. Cada fazenda em funcionamento concede à sua cidade um adicional de +2% [ICON_Gold] Ouro. A cidade da Matrix precisa de [ICON_Power] eletricidade para ativar esses rendimentos.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_6_NAME" Language="pt_BR">
+      <Text>Versão 6 da Matrix</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_6_DESCRIPTION" Language="pt_BR">
+      <Text>Requer 160 [ICON_Citizen] unidades de população processadas. Cidades com uma Fazenda de Baterias Humanas em funcionamento recebem +15% de [ICON_Production] Produção e +15% de [ICON_Science] Ciência. Com a versão 6 da Matrix, todos os Sentinelas ganham um ataque adicional por turno e podem se mover após atacar se ainda tiverem pontos de movimento.</Text>
+    </Row>
+    <Row Tag="LOC_BUILDING_SGA_MACHINES_MATRIX_6_DESCRIPTION_XP2" Language="pt_BR">
+      <Text>Requer 160 [ICON_Citizen] unidades de população processadas. Cidades com uma Fazenda de Baterias Humanas em funcionamento recebem +15% de [ICON_Production] Produção e +15% de [ICON_Science] Ciência. A cidade da Matrix precisa de [ICON_Power] eletricidade para ativar esses rendimentos. Com a versão 6 da Matrix, todos os Sentinelas ganham um ataque adicional por turno e podem se mover após atacar se ainda tiverem pontos de movimento.</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_MATRIX_6_ASSAULT" Language="pt_BR">
+      <Text>Com a versão 6 da Matrix, todos os Sentinelas ganham um ataque adicional por turno e podem se mover após atacar se ainda tiverem pontos de movimento.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_ZERO_ONE" Language="pt_BR">
+      <Text>Zero-Um</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_02" Language="pt_BR">
+      <Text>Tóquio</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_03" Language="pt_BR">
+      <Text>Pequim</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_04" Language="pt_BR">
+      <Text>Londres</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_05" Language="pt_BR">
+      <Text>Paris</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_06" Language="pt_BR">
+      <Text>Washington, D.C.</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_07" Language="pt_BR">
+      <Text>Moscou</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_08" Language="pt_BR">
+      <Text>Nova Délhi</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_09" Language="pt_BR">
+      <Text>Cairo</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_10" Language="pt_BR">
+      <Text>Berlim</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_11" Language="pt_BR">
+      <Text>Roma</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_12" Language="pt_BR">
+      <Text>Seul</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_13" Language="pt_BR">
+      <Text>Cidade do México</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_14" Language="pt_BR">
+      <Text>Brasília</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_15" Language="pt_BR">
+      <Text>Jacarta</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_16" Language="pt_BR">
+      <Text>Ancara</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_17" Language="pt_BR">
+      <Text>Teerã</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_18" Language="pt_BR">
+      <Text>Riade</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_19" Language="pt_BR">
+      <Text>Buenos Aires</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_20" Language="pt_BR">
+      <Text>Ottawa</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_21" Language="pt_BR">
+      <Text>Camberra</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_22" Language="pt_BR">
+      <Text>Madri</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_23" Language="pt_BR">
+      <Text>Atenas</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_24" Language="pt_BR">
+      <Text>Bangcoc</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_25" Language="pt_BR">
+      <Text>Manila</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_26" Language="pt_BR">
+      <Text>Hanói</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_27" Language="pt_BR">
+      <Text>Singapura</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_28" Language="pt_BR">
+      <Text>Kuala Lumpur</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_29" Language="pt_BR">
+      <Text>Nairóbi</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_30" Language="pt_BR">
+      <Text>Adis Abeba</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_31" Language="pt_BR">
+      <Text>Kinshasa</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_32" Language="pt_BR">
+      <Text>Pretória</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_33" Language="pt_BR">
+      <Text>Abuja</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_34" Language="pt_BR">
+      <Text>Lima</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_35" Language="pt_BR">
+      <Text>Bogotá</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_36" Language="pt_BR">
+      <Text>Santiago</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_37" Language="pt_BR">
+      <Text>Varsóvia</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_38" Language="pt_BR">
+      <Text>Kyiv</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_39" Language="pt_BR">
+      <Text>Viena</Text>
+    </Row>
+    <Row Tag="LOC_CITY_NAME_SGA_MACHINES_40" Language="pt_BR">
+      <Text>Estocolmo</Text>
+    </Row>
+    <Row Tag="LOC_SGA_MACHINES_NORMALISATION" Language="en_US"><Text>Combat Normalisation</Text></Row>
+    <Row Tag="LOC_SGA_MACHINES_NORMALISATION" Language="zh_Hans_CN"><Text>战力归一化</Text></Row>
+    <Row Tag="LOC_SGA_MACHINES_NORMALISATION" Language="zh_Hant_HK"><Text>戰力正規化</Text></Row>
+    <Row Tag="LOC_SGA_MACHINES_NORMALISATION" Language="ru_RU"><Text>Нормализация боевой мощи</Text></Row>
+    <Row Tag="LOC_SGA_MACHINES_NORMALISATION" Language="es_ES"><Text>Normalización de combate</Text></Row>
+    <Row Tag="LOC_SGA_MACHINES_NORMALISATION" Language="pt_BR"><Text>Normalização de combate</Text></Row>
+    <Row Tag="LOC_SGA_MACHINES_ADJ_FARM_FARM" Language="en_US"><Text>{1_num} [ICON_Production] Production from an adjacent Human Battery Farm.</Text></Row>
+    <Row Tag="LOC_SGA_MACHINES_ADJ_FARM_INDUSTRY" Language="en_US"><Text>{1_num} [ICON_Production] Production from an adjacent Industrial Zone.</Text></Row>
+    <Row Tag="LOC_SGA_MACHINES_ADJ_FARM_MATRIX" Language="en_US"><Text>{1_num} [ICON_Production] Production from the adjacent Matrix.</Text></Row>
+    <Row Tag="LOC_SGA_MACHINES_ADJ_FARM_CAMPUS" Language="en_US"><Text>{1_num} [ICON_Science] Science from an adjacent Campus.</Text></Row>
+    <Row Tag="LOC_SGA_MACHINES_ADJ_FARM_COMMERCE" Language="en_US"><Text>{1_num} [ICON_Gold] Gold from an adjacent Commercial Hub.</Text></Row>
+    <Row Tag="LOC_SGA_MACHINES_ADJ_MATRIX_FARM_SCIENCE" Language="en_US"><Text>{1_num} [ICON_Science] Science from an adjacent Human Battery Farm.</Text></Row>
+    <Row Tag="LOC_SGA_MACHINES_ADJ_MATRIX_FARM_PRODUCTION" Language="en_US"><Text>{1_num} [ICON_Production] Production from an adjacent Human Battery Farm.</Text></Row>
+    <Row Tag="LOC_SGA_MACHINES_ADJ_FARM_FARM" Language="zh_Hans_CN"><Text>{1_num} [ICON_Production] 生产力，来自相邻的人体电池农场。</Text></Row>
+    <Row Tag="LOC_SGA_MACHINES_ADJ_FARM_INDUSTRY" Language="zh_Hans_CN"><Text>{1_num} [ICON_Production] 生产力，来自相邻的工业区。</Text></Row>
+    <Row Tag="LOC_SGA_MACHINES_ADJ_FARM_MATRIX" Language="zh_Hans_CN"><Text>{1_num} [ICON_Production] 生产力，来自相邻的矩阵。</Text></Row>
+    <Row Tag="LOC_SGA_MACHINES_ADJ_FARM_CAMPUS" Language="zh_Hans_CN"><Text>{1_num} [ICON_Science] 科技值，来自相邻的学院。</Text></Row>
+    <Row Tag="LOC_SGA_MACHINES_ADJ_FARM_COMMERCE" Language="zh_Hans_CN"><Text>{1_num} [ICON_Gold] 金币，来自相邻的商业中心。</Text></Row>
+    <Row Tag="LOC_SGA_MACHINES_ADJ_MATRIX_FARM_SCIENCE" Language="zh_Hans_CN"><Text>{1_num} [ICON_Science] 科技值，来自相邻的人体电池农场。</Text></Row>
+    <Row Tag="LOC_SGA_MACHINES_ADJ_MATRIX_FARM_PRODUCTION" Language="zh_Hans_CN"><Text>{1_num} [ICON_Production] 生产力，来自相邻的人体电池农场。</Text></Row>
+    <Row Tag="LOC_SGA_MACHINES_ADJ_FARM_FARM" Language="zh_Hant_HK"><Text>{1_num} [ICON_Production] 生產力，來自相鄰的人體電池農場。</Text></Row>
+    <Row Tag="LOC_SGA_MACHINES_ADJ_FARM_INDUSTRY" Language="zh_Hant_HK"><Text>{1_num} [ICON_Production] 生產力，來自相鄰的工業區。</Text></Row>
+    <Row Tag="LOC_SGA_MACHINES_ADJ_FARM_MATRIX" Language="zh_Hant_HK"><Text>{1_num} [ICON_Production] 生產力，來自相鄰的矩陣。</Text></Row>
+    <Row Tag="LOC_SGA_MACHINES_ADJ_FARM_CAMPUS" Language="zh_Hant_HK"><Text>{1_num} [ICON_Science] 科技值，來自相鄰的校園區。</Text></Row>
+    <Row Tag="LOC_SGA_MACHINES_ADJ_FARM_COMMERCE" Language="zh_Hant_HK"><Text>{1_num} [ICON_Gold] 金幣，來自相鄰的商業中心。</Text></Row>
+    <Row Tag="LOC_SGA_MACHINES_ADJ_MATRIX_FARM_SCIENCE" Language="zh_Hant_HK"><Text>{1_num} [ICON_Science] 科技值，來自相鄰的人體電池農場。</Text></Row>
+    <Row Tag="LOC_SGA_MACHINES_ADJ_MATRIX_FARM_PRODUCTION" Language="zh_Hant_HK"><Text>{1_num} [ICON_Production] 生產力，來自相鄰的人體電池農場。</Text></Row>
+    <Row Tag="LOC_SGA_MACHINES_ADJ_FARM_FARM" Language="ru_RU"><Text>{1_num} [ICON_Production] производства за соседство с фермой человеческих батарей.</Text></Row>
+    <Row Tag="LOC_SGA_MACHINES_ADJ_FARM_INDUSTRY" Language="ru_RU"><Text>{1_num} [ICON_Production] производства за соседство с промышленной зоной.</Text></Row>
+    <Row Tag="LOC_SGA_MACHINES_ADJ_FARM_MATRIX" Language="ru_RU"><Text>{1_num} [ICON_Production] производства за соседство с Матрицей.</Text></Row>
+    <Row Tag="LOC_SGA_MACHINES_ADJ_FARM_CAMPUS" Language="ru_RU"><Text>{1_num} [ICON_Science] науки за соседство с кампусом.</Text></Row>
+    <Row Tag="LOC_SGA_MACHINES_ADJ_FARM_COMMERCE" Language="ru_RU"><Text>{1_num} [ICON_Gold] золота за соседство с коммерческим центром.</Text></Row>
+    <Row Tag="LOC_SGA_MACHINES_ADJ_MATRIX_FARM_SCIENCE" Language="ru_RU"><Text>{1_num} [ICON_Science] науки за соседство с фермой человеческих батарей.</Text></Row>
+    <Row Tag="LOC_SGA_MACHINES_ADJ_MATRIX_FARM_PRODUCTION" Language="ru_RU"><Text>{1_num} [ICON_Production] производства за соседство с фермой человеческих батарей.</Text></Row>
+    <Row Tag="LOC_SGA_MACHINES_ADJ_FARM_FARM" Language="es_ES"><Text>{1_num} [ICON_Production] Producción por adyacencia a una Granja de baterías humanas.</Text></Row>
+    <Row Tag="LOC_SGA_MACHINES_ADJ_FARM_INDUSTRY" Language="es_ES"><Text>{1_num} [ICON_Production] Producción por adyacencia a una Zona industrial.</Text></Row>
+    <Row Tag="LOC_SGA_MACHINES_ADJ_FARM_MATRIX" Language="es_ES"><Text>{1_num} [ICON_Production] Producción por adyacencia a Matrix.</Text></Row>
+    <Row Tag="LOC_SGA_MACHINES_ADJ_FARM_CAMPUS" Language="es_ES"><Text>{1_num} [ICON_Science] Ciencia por adyacencia a un Campus.</Text></Row>
+    <Row Tag="LOC_SGA_MACHINES_ADJ_FARM_COMMERCE" Language="es_ES"><Text>{1_num} [ICON_Gold] Oro por adyacencia a un Centro comercial.</Text></Row>
+    <Row Tag="LOC_SGA_MACHINES_ADJ_MATRIX_FARM_SCIENCE" Language="es_ES"><Text>{1_num} [ICON_Science] Ciencia por adyacencia a una Granja de baterías humanas.</Text></Row>
+    <Row Tag="LOC_SGA_MACHINES_ADJ_MATRIX_FARM_PRODUCTION" Language="es_ES"><Text>{1_num} [ICON_Production] Producción por adyacencia a una Granja de baterías humanas.</Text></Row>
+    <Row Tag="LOC_SGA_MACHINES_ADJ_FARM_FARM" Language="pt_BR"><Text>{1_num} [ICON_Production] Produção pela adjacência a uma Fazenda de Baterias Humanas.</Text></Row>
+    <Row Tag="LOC_SGA_MACHINES_ADJ_FARM_INDUSTRY" Language="pt_BR"><Text>{1_num} [ICON_Production] Produção pela adjacência a uma Zona Industrial.</Text></Row>
+    <Row Tag="LOC_SGA_MACHINES_ADJ_FARM_MATRIX" Language="pt_BR"><Text>{1_num} [ICON_Production] Produção pela adjacência a a Matrix.</Text></Row>
+    <Row Tag="LOC_SGA_MACHINES_ADJ_FARM_CAMPUS" Language="pt_BR"><Text>{1_num} [ICON_Science] Ciência pela adjacência a um Campus.</Text></Row>
+    <Row Tag="LOC_SGA_MACHINES_ADJ_FARM_COMMERCE" Language="pt_BR"><Text>{1_num} [ICON_Gold] Ouro pela adjacência a um Centro Comercial.</Text></Row>
+    <Row Tag="LOC_SGA_MACHINES_ADJ_MATRIX_FARM_SCIENCE" Language="pt_BR"><Text>{1_num} [ICON_Science] Ciência pela adjacência a uma Fazenda de Baterias Humanas.</Text></Row>
+    <Row Tag="LOC_SGA_MACHINES_ADJ_MATRIX_FARM_PRODUCTION" Language="pt_BR"><Text>{1_num} [ICON_Production] Produção pela adjacência a uma Fazenda de Baterias Humanas.</Text></Row>
+  </LocalizedText>
+</GameData>

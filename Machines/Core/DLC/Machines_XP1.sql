@@ -1,0 +1,26 @@
+-- Machine city loyalty in expansion rulesets.
+INSERT INTO Modifiers (ModifierId, ModifierType) VALUES ('SGA_MACHINES_CITY_LOYALTY', 'MODIFIER_PLAYER_CITIES_ADJUST_IDENTITY_PER_TURN');
+
+INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES ('SGA_MACHINES_CITY_LOYALTY', 'Amount', 999);
+
+INSERT INTO TraitModifiers (TraitType, ModifierId) VALUES ('TRAIT_LEADER_SGA_MACHINES_SECOND_RENAISSANCE', 'SGA_MACHINES_CITY_LOYALTY');
+
+-- Historic moment illustrations.
+INSERT INTO MomentIllustrations (MomentIllustrationType, MomentDataType, GameDataType, Texture) VALUES
+('MOMENT_ILLUSTRATION_UNIQUE_DISTRICT', 'MOMENT_DATA_DISTRICT', 'DISTRICT_SGA_MACHINES_MATRIX', 'Moment_Machines_Logo.dds'),
+       ('MOMENT_ILLUSTRATION_UNIQUE_DISTRICT', 'MOMENT_DATA_DISTRICT', 'DISTRICT_SGA_MACHINES_BATTERY', 'Moment_Machines_Logo.dds'),
+       ('MOMENT_ILLUSTRATION_UNIQUE_DISTRICT', 'MOMENT_DATA_DISTRICT', 'DISTRICT_SGA_MACHINES_BATTERY_2', 'Moment_Machines_Logo.dds'),
+       ('MOMENT_ILLUSTRATION_UNIQUE_DISTRICT', 'MOMENT_DATA_DISTRICT', 'DISTRICT_SGA_MACHINES_BATTERY_3', 'Moment_Machines_Logo.dds'),
+       ('MOMENT_ILLUSTRATION_UNIQUE_DISTRICT', 'MOMENT_DATA_DISTRICT', 'DISTRICT_SGA_MACHINES_BATTERY_4', 'Moment_Machines_Logo.dds'),
+       ('MOMENT_ILLUSTRATION_UNIQUE_DISTRICT', 'MOMENT_DATA_DISTRICT', 'DISTRICT_SGA_MACHINES_BATTERY_5', 'Moment_Machines_Logo.dds');
+
+INSERT INTO MomentIllustrations (MomentIllustrationType, MomentDataType, GameDataType, Texture)
+SELECT 'MOMENT_ILLUSTRATION_UNIQUE_BUILDING', 'MOMENT_DATA_BUILDING', BuildingType, 'Moment_Machines_Logo.dds'
+FROM Buildings
+WHERE TraitType = 'TRAIT_CIVILIZATION_SGA_MACHINES_BATTERY'
+  AND InternalOnly = 0;
+
+INSERT INTO MomentIllustrations (MomentIllustrationType, MomentDataType, GameDataType, Texture)
+SELECT 'MOMENT_ILLUSTRATION_UNIQUE_UNIT', 'MOMENT_DATA_UNIT', UnitType, 'Moment_Machines_Logo.dds'
+FROM Units
+WHERE TraitType = 'TRAIT_CIVILIZATION_SGA_MACHINES_UNITS';

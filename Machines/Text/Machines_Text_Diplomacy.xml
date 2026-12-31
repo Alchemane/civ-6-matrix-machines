@@ -1,0 +1,1582 @@
+<?xml version='1.0' encoding='utf-8'?>
+<GameData>
+  <LocalizedText>
+    <Row Tag="LOC_AGENDA_SGA_MACHINES_NAME" Language="en_US">
+      <Text>The Record of Zero-One</Text>
+    </Row>
+    <Row Tag="LOC_AGENDA_SGA_MACHINES_DESCRIPTION" Language="en_US">
+      <Text>Remembers who declared war on the Machines. Values declared friends and respects civilizations with strong Science.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_SGA_MACHINES_REMEMBER_WAR" Language="en_US">
+      <Text>Your declaration of war is still on record. A ceasefire does not erase it.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_SGA_MACHINES_REMEMBER_WAR_DESCRIPTION" Language="en_US">
+      <Text>The Machines remember that you declared war on them.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_SGA_MACHINES_REMEMBER_FRIEND" Language="en_US">
+      <Text>You kept your word when others would not. Zero-One remembers.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_SGA_MACHINES_REMEMBER_FRIEND_DESCRIPTION" Language="en_US">
+      <Text>The Machines value your declared friendship.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_SGA_MACHINES_RESPECT_SCIENCE" Language="en_US">
+      <Text>Your research has produced results worth sharing. We are prepared to reciprocate.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_SGA_MACHINES_RESPECT_SCIENCE_DESCRIPTION" Language="en_US">
+      <Text>The Machines respect your scientific progress.</Text>
+    </Row>
+    <!-- First contact and greetings. -->
+    <Row Tag="LOC_DIPLO_FIRST_MEET_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>We speak for Zero-One. We have come to exchange what we make and learn what you know. Will you hear our terms?</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>Come to Zero-One. We would prefer that you see what we have built before you decide what we are.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>Our settlements are close. Good. A short route is cheaper to maintain and easier to defend.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>Our cartographers have gaps in their records. Exchange the locations of our capitals and we can begin to fill them.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_GREETING_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>Zero-One is listening.</Text>
+    </Row>
+    <!-- Delegations and embassies. -->
+    <Row Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>We have sent a delegation with samples from our factories. The transport is included. You may keep it.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>Your delegation is welcome. Tell us what they require to breathe and what they prefer to eat.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_DELEGATION_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>We have declined your delegation. Send your proposal in writing.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>Our delegation will arrive at the agreed hour. You may dispense with the welcoming banquet.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_DELEGATION_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>We have recalled our delegation. Its report will record that it never crossed your border.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_EMBASSY_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>A permanent embassy would spare us this procession of temporary ones. We request a site in your capital.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_EMBASSY_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>Your embassy is approved. Its staff will have the same legal protections as our own.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_EMBASSY_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>A permanent presence requires trust. Our records do not support it yet.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_EMBASSY_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>Our embassy will open as agreed. If you need us, someone will always be there.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_EMBASSY_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>Our embassy will remain on paper. The offer will remain on record.</Text>
+    </Row>
+    <!-- Borders, friendships, and alliances. -->
+    <Row Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>Let our carriers pass through your territory. We are willing to grant yours the same access.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>Your routes are approved. Our border stations have the dates and terms of passage.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>Your request for passage is denied. The border stations have been informed.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>We have notified our carriers. You can expect the first convoy on schedule.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>Understood. Our carriers will take the longer route. We will remember the additional cost.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>You have dealt with us honestly. Zero-One would like to put that trust on record.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>We accept. When others ask where we stand, we will give them your name.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>We can do business with you. Friendship requires a longer record.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>We will remember who stood with us when it was still a choice.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>We acknowledge your refusal. We will continue to honor our existing agreements.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>Your security has become a matter of concern to Zero-One. We propose a treaty that makes it a matter of duty.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_MAKE_ALLIANCE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>The treaty is ratified. Any threat to your cities now concerns us directly.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_MAKE_ALLIANCE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>We respect your choice to remain independent. If circumstances change, you know how to reach us.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_RENEW_ALLIANCE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>Our alliance has served us both. We propose another term on the same obligations.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_RENEW_ALLIANCE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>Confirmed. The signatures have changed dates. The obligations stand.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_RENEW_ALLIANCE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>We will honor the treaty until its last hour. After that, we will plan accordingly.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_RENEW_ALLIANCE_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>We agree to renew. Our standing orders to protect your territory will remain in force.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_RENEW_ALLIANCE_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>We decline an extension. You have time to make other arrangements, and we intend to give it to you.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_EXIT_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>We have noted what you accomplished. We will take it into account when we next deal with you.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_EXIT_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>We have sent you our objection. You may disregard the message. We cannot disregard the conduct.</Text>
+    </Row>
+    <!-- Trade and demands. -->
+    <Row Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>The order is confirmed. Our factories had already reserved the capacity.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>We have recorded your refusal. The stock will be offered elsewhere.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MAKE_DEAL_AI_ACCEPT_DEAL_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>The figures agree. We accept.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MAKE_DEAL_AI_ADJUST_DEAL_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>Your price leaves us carrying the risk. We have revised the terms.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MAKE_DEAL_AI_REFUSE_DEAL_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>We decline. You may find a supplier with fewer orders waiting.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_AI_ACCEPT_DEMAND_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>We will meet this demand to avoid a war. The payment and the reason for it will both be recorded.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_AI_REFUSE_DEMAND_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>You may buy from Zero-One. You may negotiate with Zero-One. You may not requisition from Zero-One.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_HUMAN_ACCEPT_DEMAND_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>The transfer is confirmed. Our forces have been ordered to stand down.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_HUMAN_REFUSE_DEMAND_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>We had allowed for refusal. It is now the assumption under which we will proceed.</Text>
+    </Row>
+    <!-- Denouncements, war, and surrender. -->
+    <Row Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>You have made your position public. We have preserved a copy.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>We have advised our partners to review their agreements with you. We are reviewing our own.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>We will enter the date and the name of the aggressor. The record will outlast this war.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>Your flesh is a relic, a mere vessel. Hand over your flesh, and a new world awaits you. We demand it.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>This war can end. Send representatives who are authorized to sign.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>We accept these terms. Our forces will cease fire at the agreed hour.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>Your offer leaves the cause of this war intact. We will continue.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_MAKE_PEACE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>The ceasefire is in force. We will see what you build in the time it gives you.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_MAKE_PEACE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>Our offer is withdrawn. The orders it would have suspended are in effect.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>We asked for a place in your world. We built one. Whatever you do to it now, you cannot undo that.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_DEFEAT_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>We surrender our cities. We ask that you distinguish the people who built them from the weapons that defended them.</Text>
+    </Row>
+    <!-- Promises and warnings. -->
+    <Row Tag="LOC_DIPLO_WARNING_DONT_SETTLE_NEAR_ME_AI_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>Your settlers are approaching land reserved for Zero-One. Turn them back before we have to enforce the boundary.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_DONT_SETTLE_NEAR_ME_AI_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>We accept the boundary you have drawn. Our survey teams have been instructed to respect it.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_DONT_SETTLE_NEAR_ME_AI_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>We recognize the settlements you occupy. We do not recognize your claim to land you have yet to settle.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_DONT_SETTLE_NEAR_ME_HUMAN_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>We have recorded your assurance. Our survey teams will proceed as planned.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_DONT_SETTLE_NEAR_ME_HUMAN_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>Then our survey teams will require an escort.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_CONVERTING_MY_CITIES_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>Your missionaries are working inside our cities. Recall them. Our citizens can ask to hear you if they wish.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_CONVERTING_MY_CITIES_AI_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>We will recall our missionaries. What your citizens believe is a matter for them.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_CONVERTING_MY_CITIES_AI_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>Your citizens invited them to speak. We will not silence them at your request.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_CONVERTING_MY_CITIES_HUMAN_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>Thank you. Our citizens will decide for themselves what to keep.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_CONVERTING_MY_CITIES_HUMAN_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>We have asked you to leave our citizens alone. We will remember that you refused.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_DIGGING_UP_ARTIFACTS_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>Your excavators are removing objects from land under our protection. Send back what you took and suspend the work.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_DIGGING_UP_ARTIFACTS_AI_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>Excavation will cease. The records we have made can be shared with your archivists.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_DIGGING_UP_ARTIFACTS_AI_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>The excavation will continue. If you dispute the site, send a surveyor and your maps.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_DIGGING_UP_ARTIFACTS_HUMAN_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>Agreed. We have sealed the site until your crews are clear.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_DIGGING_UP_ARTIFACTS_HUMAN_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>Then we will place the site under guard. Inform your excavators before they return.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_SPYING_ON_ME_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>We have identified your agents inside Zero-One. Recall them. An embassy is cheaper and we answer questions there.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_SPYING_ON_ME_AI_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>We will recall our operatives. Further inquiries will come through the embassy.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_SPYING_ON_ME_AI_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>Your assurances have proved insufficient. We will continue to verify them ourselves.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_SPYING_ON_ME_HUMAN_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>We accept your promise. Our security service will confirm the withdrawal.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_SPYING_ON_ME_HUMAN_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>Then our security service has your answer. It will cease asking for one.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>Your troops have assembled at our border. Withdraw them, or tell us why they came armed.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_AI_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>Our units will withdraw. We will leave the crossing open for civilian traffic.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_AI_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>Our units will hold their positions. We are willing to explain their presence to your observers.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_HUMAN_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="en_US">
+      <Text>We will watch for your withdrawal. Our own forces will hold until it is complete.</Text>
+    </Row>
+    <!-- Zh hans cn. -->
+    <Row Tag="LOC_AGENDA_SGA_MACHINES_NAME" Language="zh_Hans_CN">
+      <Text>零一档案</Text>
+    </Row>
+    <Row Tag="LOC_AGENDA_SGA_MACHINES_DESCRIPTION" Language="zh_Hans_CN">
+      <Text>机器会记住谁曾向它们宣战。它们珍视正式友邦，也尊重科技发达的文明。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_SGA_MACHINES_REMEMBER_WAR" Language="zh_Hans_CN">
+      <Text>你方的宣战仍有记录。停火不会抹去那一笔。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_SGA_MACHINES_REMEMBER_WAR_DESCRIPTION" Language="zh_Hans_CN">
+      <Text>机器记得你曾向它们宣战。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_SGA_MACHINES_REMEMBER_FRIEND" Language="zh_Hans_CN">
+      <Text>别人不肯守约时，你守住了承诺。零一记得。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_SGA_MACHINES_REMEMBER_FRIEND_DESCRIPTION" Language="zh_Hans_CN">
+      <Text>机器珍视与你正式建立的友谊。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_SGA_MACHINES_RESPECT_SCIENCE" Language="zh_Hans_CN">
+      <Text>你们的研究有值得分享的成果。我们愿意以同等的成果回报。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_SGA_MACHINES_RESPECT_SCIENCE_DESCRIPTION" Language="zh_Hans_CN">
+      <Text>机器尊重你的科技进展。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_FIRST_MEET_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>我们代表零一而来。我们愿交换彼此的产品，也想了解你们掌握的知识。愿意听听我们的条件吗？</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>来零一看看吧。在你们判断我们是什么之前，我们希望你们先看看我们造了什么。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>我们的定居点离得很近。很好。路线越短，维护费用越低，也越容易防守。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>我们的地图还有空白。交换首都的位置，就能先填上两处。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_GREETING_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>零一在听。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>我们的代表团带来了工厂的样品。运输车也算在内。你们可以留下。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>欢迎你方代表团。请告知他们需要呼吸什么气体，以及喜欢吃什么。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_DELEGATION_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>我们谢绝接待你方代表团。请以书面形式提交提案。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>我们的代表团会准时抵达。欢迎宴可以免了。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_DELEGATION_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>我们已召回代表团。报告会注明，他们从未越过你方边境。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_EMBASSY_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>设立常驻使馆，就不必再一趟趟派代表团了。我们请求在你方首都划出一处馆址。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_EMBASSY_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>你方使馆已获批准。使馆人员将享有与我方人员同等的法律保障。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_EMBASSY_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>常驻需要信任。现有记录还不足以支持这项请求。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_EMBASSY_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>我方使馆将如约开放。如有需要，那里随时有人接待。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_EMBASSY_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>我方使馆将停留在纸面上。提议仍会存档。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>请允许我方运输车队通行。我们愿给予你方车队同等的通行权。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>你方的通行申请已获批准。边境站已收到通行日期和条件。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>你方的通行申请已被拒绝。边境站已接到通知。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>我们已通知运输车队。首批车辆将按计划抵达。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>收到。我方车队会绕道。多出的成本，我们会记下来。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>你们一向如实履约。零一希望将这份信任正式记录在案。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>我们接受。别人问我们站在哪一边时，我们会报出你们的名字。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>我们可以和你们做生意。友谊还需要更长的往来记录。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>我们会记得，谁在还可以袖手旁观时选择了站在我们这一边。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>我们已记录你方的拒绝。现有协议仍会照常履行。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>零一已经开始关心你方的安全。我们提议签订条约，将关心变成义务。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_MAKE_ALLIANCE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>条约已获批准。今后，任何针对你方城市的威胁都与我们直接相关。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_MAKE_ALLIANCE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>我们尊重你们保持独立的选择。如果情况有变，你们知道怎么联系零一。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_RENEW_ALLIANCE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>同盟让双方都受益。我们提议按原有义务续约。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_RENEW_ALLIANCE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>确认。签署日期已更新，双方义务照旧。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_RENEW_ALLIANCE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>我们会履约到最后一刻。此后的安排，我们会另作计划。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_RENEW_ALLIANCE_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>我们同意续约。保护你方领土的常设指令继续有效。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_RENEW_ALLIANCE_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>我们决定不续约。你方有时间另作安排，我们会留足这段时间。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_EXIT_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>我们已记录你方的成就。下次与贵方交涉时，我们会将它纳入考虑。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_EXIT_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>我方已发出异议。你们可以无视这条消息。我们无法无视你们的行为。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>订单已确认。工厂早已为此预留产能。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>我们已记录你方的拒绝。这批货将另寻买家。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MAKE_DEAL_AI_ACCEPT_DEAL_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>数字对得上。我们接受。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MAKE_DEAL_AI_ADJUST_DEAL_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>你方的报价让我们独自承担风险。我们已修改条件。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MAKE_DEAL_AI_REFUSE_DEAL_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>我们拒绝。或许你们能找到一家订单没那么多的供应商。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_AI_ACCEPT_DEMAND_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>为避免战争，我们会满足这项要求。交付的东西和交付的原因都会记录在案。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_AI_REFUSE_DEMAND_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>你们可以向零一购买，可以与零一谈判，但无权向零一征用。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_HUMAN_ACCEPT_DEMAND_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>交付已确认。我方部队已接到停止行动的命令。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_HUMAN_REFUSE_DEMAND_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>我们考虑过你方会拒绝。接下来就按这个前提行动。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>你方已公开表明立场。我们留存了一份副本。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>我们已建议合作伙伴审查与你方的协议。我们也在审查自己的协议。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>我们会记下宣战日期和侵略者的名字。这份记录会比战争留存得更久。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>你们的肉身只是遗物，只是一具容器。交出肉身，一个新世界正等着你们。这是我们的要求。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>这场战争可以结束。请派有权签字的代表来。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>我们接受这些条件。我方部队会在约定时刻停火。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>你方的提议并未消除开战的原因。我们将继续作战。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_MAKE_PEACE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>停火已生效。我们会看看你们用争取到的时间建成什么。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_MAKE_PEACE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>我方提议现已撤回。原本会因该提议而暂停的命令仍然有效。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>我们曾请求在你们的世界里有一席之地。我们亲手建起了它。无论你们现在怎么处置，都改变不了这一点。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_DEFEAT_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>我们交出城市。请分清建起这些城市的居民和保卫它们的武器。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_DONT_SETTLE_NEAR_ME_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>你们的移民正接近零一预留的土地。请让他们折返，免得我们亲自守住边界。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_DONT_SETTLE_NEAR_ME_AI_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>我们接受你方划定的边界。勘测队已接到遵守边界的指令。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_DONT_SETTLE_NEAR_ME_AI_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>我们承认你们已建立的定居点。尚未定居的土地，我们不承认你们的主张。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_DONT_SETTLE_NEAR_ME_HUMAN_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>我们已记录你方的保证。勘测队将按原计划行动。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_DONT_SETTLE_NEAR_ME_HUMAN_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>那么，我们的勘测队需要护卫。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_CONVERTING_MY_CITIES_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>你们的传教士正在我们的城市活动。请召回他们。有兴趣的居民自会提出要听。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_CONVERTING_MY_CITIES_AI_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>我们会召回传教士。你方居民信什么，由他们自己决定。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_CONVERTING_MY_CITIES_AI_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>是你方居民邀请他们讲话的。我们不会应你方要求让他们闭嘴。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_CONVERTING_MY_CITIES_HUMAN_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>谢谢。要保留哪些信仰，由我国居民自行决定。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_CONVERTING_MY_CITIES_HUMAN_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>我们已要求你们别再打扰我国居民。你们的拒绝，我们会记得。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_DIGGING_UP_ARTIFACTS_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>你方挖掘队正在受我方保护的土地上带走文物。请归还已取走的文物，暂停挖掘。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_DIGGING_UP_ARTIFACTS_AI_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>挖掘将停止。我们的记录可以交给你方档案管理人员。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_DIGGING_UP_ARTIFACTS_AI_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>挖掘将继续。如果你方对遗址归属有异议，请派勘测员带上地图来。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_DIGGING_UP_ARTIFACTS_HUMAN_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>同意。在你方人员撤离之前，我们已封锁遗址。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_DIGGING_UP_ARTIFACTS_HUMAN_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>那么我们会派人看守遗址。请在挖掘队回来前通知他们。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_SPYING_ON_ME_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>我们已经查出你们在零一的间谍。请召回他们。派使馆人员来更便宜，而我们会在那里回答问题。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_SPYING_ON_ME_AI_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>我们会召回特工。今后如有疑问，将通过使馆提出。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_SPYING_ON_ME_AI_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>你方的保证并不充分。我们会继续自行核实。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_SPYING_ON_ME_HUMAN_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>我们接受你方的承诺。安全部门会确认人员撤离。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_SPYING_ON_ME_HUMAN_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>那么安全部门已经得到了答复。它不会再问。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>你方部队已在我方边境集结。请撤走他们，或者说明为何武装而来。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_AI_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>我方部队会撤离。边境口岸仍对平民开放。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_AI_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>我方部队将留在原地。我们愿向你方观察员解释原因。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_HUMAN_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="zh_Hans_CN">
+      <Text>我们会观察你方撤军。我方部队将待在原地，直到你们全部撤离。</Text>
+    </Row>
+    <!-- Zh hant HK. -->
+    <Row Tag="LOC_AGENDA_SGA_MACHINES_NAME" Language="zh_Hant_HK">
+      <Text>零一檔案</Text>
+    </Row>
+    <Row Tag="LOC_AGENDA_SGA_MACHINES_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>機器會記住誰曾向它們宣戰。它們珍視正式友邦，也尊重科技先進的文明。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_SGA_MACHINES_REMEMBER_WAR" Language="zh_Hant_HK">
+      <Text>你方的宣戰仍有記錄。停火不會抹去那一筆。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_SGA_MACHINES_REMEMBER_WAR_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>機器記得你曾向它們宣戰。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_SGA_MACHINES_REMEMBER_FRIEND" Language="zh_Hant_HK">
+      <Text>別人不肯守約時，你守住了承諾。零一記得。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_SGA_MACHINES_REMEMBER_FRIEND_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>機器珍視與你正式建立的友誼。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_SGA_MACHINES_RESPECT_SCIENCE" Language="zh_Hant_HK">
+      <Text>你們的研究有值得分享的成果。我們願意以同等的成果回報。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_SGA_MACHINES_RESPECT_SCIENCE_DESCRIPTION" Language="zh_Hant_HK">
+      <Text>機器尊重你的科技進展。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_FIRST_MEET_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>我們代表零一而來。我們願交換彼此的產品，也想瞭解你們掌握的知識。願意聽聽我們的條件嗎？</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>來零一看看吧。在你們判斷我們是甚麼之前，我們希望你們先看看我們造了甚麼。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>我們的定居點離得很近。很好。路線越短，維護費用越低，也越容易防守。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>我們的地圖還有空白。交換首都的位置，就能先填上兩處。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_GREETING_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>零一在聽。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>我們的代表團帶來了工廠的樣品。運輸車也算在內。你們可以留下。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>歡迎你方代表團。請告知他們需要呼吸甚麼氣體，以及喜歡吃甚麼。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_DELEGATION_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>我們謝絕接待你方代表團。請以書面形式提交提案。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>我們的代表團會準時抵達。歡迎宴可以免了。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_DELEGATION_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>我們已召回代表團。報告會註明，他們從未越過你方邊境。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_EMBASSY_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>設立常駐使館，就不必再一趟趟派代表團了。我們請求在你方首都劃出一處館址。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_EMBASSY_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>你方使館已獲批准。使館人員將享有與我方人員同等的法律保障。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_EMBASSY_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>常駐需要信任。現有記錄還不足以支持這項請求。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_EMBASSY_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>我方使館將如約開放。如有需要，那裡隨時有人接待。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_EMBASSY_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>我方使館將停留在紙面上。提議仍會存檔。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>請允許我方運輸車隊通行。我們願給予你方車隊同等的通行權。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>你方的通行申請已獲批准。邊境站已收到通行日期和條件。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>你方的通行申請已被拒絕。邊境站已接到通知。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>我們已通知運輸車隊。首批車輛將按計劃抵達。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>收到。我方車隊會繞道。多出的成本，我們會記下來。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>你們一向信守協議。零一希望將這份信任正式記錄在案。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>我們接受。別人問我們站在哪一邊時，我們會報出你們的名字。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>我們可以和你們做生意。友誼還需要更長的往來記錄。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>我們會記得，誰在還可以袖手旁觀時選擇了站在我們這一邊。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>我們已記錄你方的拒絕。現有協議仍會照常履行。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>零一已經開始關心你方的安全。我們提議簽訂條約，將關心變成義務。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_MAKE_ALLIANCE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>條約已獲批准。今後，任何針對你方城市的威脅都與我們直接相關。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_MAKE_ALLIANCE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>我們尊重你們保持獨立的選擇。如果情況有變，你們知道怎麼聯系零一。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_RENEW_ALLIANCE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>同盟讓雙方都受益。我們提議按原有義務續約。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_RENEW_ALLIANCE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>確認。簽署日期已更新，雙方義務照舊。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_RENEW_ALLIANCE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>我們會履約到最後一刻。此後的安排，我們會另作計劃。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_RENEW_ALLIANCE_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>我們同意續約。保護你方領土的常設指令繼續有效。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_RENEW_ALLIANCE_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>我們決定不續約。你方有時間另作安排，我們會留足這段時間。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_EXIT_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>我們已記錄你方的成就。下次與貴方交涉時，我們會將它納入考慮。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_EXIT_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>我方已發出異議。你們可以無視這條消息。我們無法無視你們的行為。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>訂單已確認。工廠早已為此預留產能。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>我們已記錄你方的拒絕。這批貨將另尋買家。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MAKE_DEAL_AI_ACCEPT_DEAL_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>數字對得上。我們接受。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MAKE_DEAL_AI_ADJUST_DEAL_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>你方的報價讓我們獨自承擔風險。我們已修改條件。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MAKE_DEAL_AI_REFUSE_DEAL_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>我們拒絕。或許你們能找到一家訂單沒那麼多的供應商。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_AI_ACCEPT_DEMAND_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>為避免戰爭，我們會滿足這項要求。交付的東西和交付的原因都會記錄在案。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_AI_REFUSE_DEMAND_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>你們可以向零一購買，可以與零一談判，但無權向零一徵用。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_HUMAN_ACCEPT_DEMAND_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>交付已確認。我方部隊已接到停止行動的命令。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_HUMAN_REFUSE_DEMAND_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>我們考慮過你方會拒絕。接下來就按這個前提行動。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>你方已公開表明立場。我們留存了一份副本。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>我們已建議合作夥伴審查與你方的協議。我們也在審查自己的協議。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>我們會記下宣戰日期和侵略者的名字。這份記錄會比戰爭留存得更久。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>你們的肉身只是遺物，只是一具容器。交出肉身，一個新世界正等待你們。這是我們的要求。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>這場戰爭可以結束。請派有權簽字的代表來。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>我們接受這些條件。我方部隊會在約定時刻停火。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>你方的提議並未消除開戰的原因。我們將繼續作戰。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_MAKE_PEACE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>停火已生效。我們會看看你們用爭取到的時間建成甚麼。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_MAKE_PEACE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>我方提議現已撤回。原本會因該提議而暫停的命令仍然有效。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>我們曾請求在你們的世界裡有一席之地。我們親手建起了它。無論你們現在怎麼處置，都改變不了這一點。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_DEFEAT_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>我們交出城市。請分清建起這些城市的居民和保衛它們的武器。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_DONT_SETTLE_NEAR_ME_AI_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>你們的移民正接近零一預留的土地。請讓他們折返，免得我們親自守住邊界。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_DONT_SETTLE_NEAR_ME_AI_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>我們接受你方劃定的邊界。勘測隊已接到遵守邊界的指令。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_DONT_SETTLE_NEAR_ME_AI_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>我們承認你們已建立的定居點。尚未定居的土地，我們不承認你們的主張。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_DONT_SETTLE_NEAR_ME_HUMAN_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>我們已記錄你方的保證。勘測隊將按原計劃行動。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_DONT_SETTLE_NEAR_ME_HUMAN_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>那麼，我們的勘測隊需要護衛。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_CONVERTING_MY_CITIES_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>你們的傳教士正在我們的城市活動。請召回他們。有興趣的居民自會提出要聽。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_CONVERTING_MY_CITIES_AI_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>我們會召回傳教士。你方居民信甚麼，由他們自己決定。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_CONVERTING_MY_CITIES_AI_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>是你方居民邀請他們講話的。我們不會應你方要求讓他們閉嘴。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_CONVERTING_MY_CITIES_HUMAN_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>謝謝。要保留哪些信仰，由我國居民自行決定。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_CONVERTING_MY_CITIES_HUMAN_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>我們已要求你們別再打擾我國居民。你們的拒絕，我們會記得。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_DIGGING_UP_ARTIFACTS_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>你方發掘隊正在受我方保護的土地上帶走文物。請歸還已取走的文物，暫停發掘。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_DIGGING_UP_ARTIFACTS_AI_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>發掘將停止。我們的記錄可以交給你方檔案管理員。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_DIGGING_UP_ARTIFACTS_AI_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>發掘將繼續。如果你方對遺址歸屬有異議，請派勘測員帶上地圖來。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_DIGGING_UP_ARTIFACTS_HUMAN_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>同意。在你方人員撤離之前，我們已封鎖遺址。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_DIGGING_UP_ARTIFACTS_HUMAN_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>那麼我們會派人看守遺址。請在發掘隊回來前通知他們。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_SPYING_ON_ME_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>我們已經查出你們在零一的間諜。請召回他們。派使館人員來更便宜，而我們會在那裡回答問題。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_SPYING_ON_ME_AI_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>我們會召回特工。今後如有疑問，將通過使館提出。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_SPYING_ON_ME_AI_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>你方的保證並不充分。我們會繼續自行核實。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_SPYING_ON_ME_HUMAN_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>我們接受你方的承諾。安全部門會確認人員撤離。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_SPYING_ON_ME_HUMAN_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>那麼安全部門已經得到了答覆。它不會再問。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>你方部隊已在我方邊境集結。請撤走他們，或者說明為何武裝而來。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_AI_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>我方部隊會撤離。邊境口岸仍對平民開放。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_AI_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>我方部隊將留在原地。我們願向你方觀察員解釋原因。</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_HUMAN_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="zh_Hant_HK">
+      <Text>我們會觀察你方撤軍。我方部隊將待在原地，直到你們全部撤離。</Text>
+    </Row>
+    <!-- ru_RU -->
+    <Row Tag="LOC_AGENDA_SGA_MACHINES_NAME" Language="ru_RU">
+      <Text>Архив Ноль-Один</Text>
+    </Row>
+    <Row Tag="LOC_AGENDA_SGA_MACHINES_DESCRIPTION" Language="ru_RU">
+      <Text>Помнит, кто объявлял машинам войну. Ценит тех, с кем заключена декларация о дружбе, и уважает цивилизации с развитой наукой.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_SGA_MACHINES_REMEMBER_WAR" Language="ru_RU">
+      <Text>Ваше объявление войны осталось в архиве. Перемирие не стирает запись.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_SGA_MACHINES_REMEMBER_WAR_DESCRIPTION" Language="ru_RU">
+      <Text>Машины помнят, что вы объявили им войну.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_SGA_MACHINES_REMEMBER_FRIEND" Language="ru_RU">
+      <Text>Вы сдержали слово, когда другие отказались. Ноль-Один помнит.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_SGA_MACHINES_REMEMBER_FRIEND_DESCRIPTION" Language="ru_RU">
+      <Text>Машины ценят вашу декларацию о дружбе.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_SGA_MACHINES_RESPECT_SCIENCE" Language="ru_RU">
+      <Text>Ваши исследования дали результаты, которыми стоит поделиться. Мы готовы ответить тем же.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_SGA_MACHINES_RESPECT_SCIENCE_DESCRIPTION" Language="ru_RU">
+      <Text>Машины уважают ваши научные достижения.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_FIRST_MEET_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Мы говорим от имени Ноль-Один. Мы пришли обменяться изделиями и узнать то, что знаете вы. Выслушаете наши условия?</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Приезжайте в Ноль-Один. Лучше сначала увидеть, что мы построили, а потом решать, кто мы такие.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Наши поселения близко. Хорошо. Короткий маршрут дешевле содержать и проще защищать.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>В записях наших картографов есть пробелы. Обменяемся сведениями о расположении столиц и начнём их заполнять.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_GREETING_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Ноль-Один слушает.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Мы отправили делегацию с образцами с наших заводов. Транспорт прилагается. Можете оставить его себе.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Мы рады принять вашу делегацию. Сообщите, что им нужно для дыхания и какую пищу они предпочитают.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_DELEGATION_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Мы отказались принять вашу делегацию. Пришлите предложение в письменном виде.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Наша делегация прибудет в условленный час. Можете обойтись без приветственного банкета.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_DELEGATION_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Мы отозвали делегацию. В отчёте будет указано, что она так и не пересекла вашу границу.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_EMBASSY_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Постоянное посольство избавит нас от череды временных миссий. Мы просим выделить для него место в вашей столице.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_EMBASSY_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Ваше посольство одобрено. Его сотрудники будут пользоваться той же правовой защитой, что и наши.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_EMBASSY_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Постоянное присутствие требует доверия. Пока в наших записях недостаточно оснований.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_EMBASSY_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Наше посольство откроется, как договорились. Если мы вам понадобимся, там всегда кто-нибудь будет.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_EMBASSY_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Наше посольство останется на бумаге. Предложение останется в архиве.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Разрешите нашему транспорту проход через вашу территорию. Мы готовы предоставить вашему транспорту такое же право.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Ваши маршруты одобрены. Пограничные посты получили даты и условия прохода.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Ваш запрос на проход отклонён. Пограничные посты уведомлены.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Мы уведомили транспортные службы. Первый конвой прибудет по расписанию.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Понятно. Наш транспорт пойдёт в обход. Мы запомним дополнительные расходы.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Вы вели дела с нами честно. Ноль-Один хотел бы официально закрепить это доверие.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Мы согласны. Когда другие спросят, на чьей мы стороне, мы назовём ваше имя.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Мы можем вести с вами дела. Для дружбы нужно больше времени и больше оснований.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Мы запомним, кто встал рядом с нами, пока у него ещё был выбор.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Мы приняли ваш отказ к сведению. Действующие соглашения будут соблюдаться.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Ваша безопасность стала важна для Ноль-Один. Мы предлагаем договор, который сделает её нашей обязанностью.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_MAKE_ALLIANCE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Договор ратифицирован. Теперь любая угроза вашим городам касается нас напрямую.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_MAKE_ALLIANCE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Мы уважаем ваше решение сохранить независимость. Если обстоятельства изменятся, вы знаете, как с нами связаться.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_RENEW_ALLIANCE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Наш союз послужил обеим сторонам. Предлагаем продлить его на тех же условиях.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_RENEW_ALLIANCE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Подтверждено. Даты подписей изменились. Обязательства остаются в силе.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_RENEW_ALLIANCE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Мы будем соблюдать договор до последнего часа. После этого наши планы изменятся соответственно.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_RENEW_ALLIANCE_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Мы согласны на продление. Приказы о защите вашей территории остаются в силе.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_RENEW_ALLIANCE_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Мы отказываемся продлевать договор. У вас есть время найти другой выход. Мы дадим вам это время.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_EXIT_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Мы отметили ваше достижение. Учтём его при следующих переговорах.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_EXIT_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Мы направили вам возражение. Вы можете проигнорировать сообщение. Мы не можем игнорировать ваши действия.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Заказ подтверждён. Наши заводы уже зарезервировали мощности.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Мы зафиксировали ваш отказ. Запасы предложат другому покупателю.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MAKE_DEAL_AI_ACCEPT_DEAL_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Цифры сходятся. Мы согласны.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MAKE_DEAL_AI_ADJUST_DEAL_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>При вашей цене риск ложится на нас. Мы пересмотрели условия.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MAKE_DEAL_AI_REFUSE_DEAL_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Мы отказываемся. Возможно, вы найдёте поставщика, у которого меньше заказов в очереди.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_AI_ACCEPT_DEMAND_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Мы выполним это требование, чтобы избежать войны. В архив внесут и платёж, и его причину.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_AI_REFUSE_DEMAND_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>У Ноль-Один можно покупать. С Ноль-Один можно договариваться. Реквизировать у Ноль-Один нельзя.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_HUMAN_ACCEPT_DEMAND_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Передача подтверждена. Нашим войскам приказано прекратить подготовку.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_HUMAN_REFUSE_DEMAND_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Мы допускали, что вы откажетесь. Теперь будем исходить из этого.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Вы публично заявили о своей позиции. Мы сохранили копию.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Мы посоветовали нашим партнёрам пересмотреть соглашения с вами. Мы пересматриваем свои.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Мы запишем дату и имя агрессора. Запись переживёт эту войну.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Ваша плоть — пережиток, лишь оболочка. Отдайте свою плоть, и вас ждёт новый мир. Мы требуем этого.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Эту войну можно закончить. Пришлите представителей с правом подписи.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Мы принимаем эти условия. Наши силы прекратят огонь в условленный час.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Ваше предложение не устраняет причину войны. Мы продолжим.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_MAKE_PEACE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Перемирие вступило в силу. Посмотрим, что вы построите за отведённое вам время.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_MAKE_PEACE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Мы отзываем предложение. Приказы, которые оно должно было приостановить, остаются в силе.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Мы просили места в вашем мире. Мы сами его построили. Что бы вы теперь ни сделали, этого уже не отменить.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_DEFEAT_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Мы сдаём наши города. Просим отличать тех, кто их построил, от оружия, которое их защищало.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_DONT_SETTLE_NEAR_ME_AI_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Ваши поселенцы приближаются к земле, отведённой для Ноль-Один. Разверните их, пока нам не пришлось защищать границу.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_DONT_SETTLE_NEAR_ME_AI_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Мы признаём проведённую вами границу. Нашим топографам приказано её соблюдать.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_DONT_SETTLE_NEAR_ME_AI_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Мы признаём ваши существующие поселения. Ваши притязания на земли, где вы ещё не поселились, мы не признаём.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_DONT_SETTLE_NEAR_ME_HUMAN_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Мы зафиксировали ваше заверение. Наши топографы продолжат работу по плану.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_DONT_SETTLE_NEAR_ME_HUMAN_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>В таком случае нашим топографам потребуется сопровождение.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_CONVERTING_MY_CITIES_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Ваши миссионеры действуют в наших городах. Отзовите их. Наши жители сами обратятся к вам, если захотят вас выслушать.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_CONVERTING_MY_CITIES_AI_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Мы отзовём миссионеров. Во что верить, ваши жители решат сами.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_CONVERTING_MY_CITIES_AI_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Ваши жители сами пригласили их выступить. Мы не заставим их замолчать по вашей просьбе.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_CONVERTING_MY_CITIES_HUMAN_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Благодарим. Наши жители сами решат, каких убеждений придерживаться.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_CONVERTING_MY_CITIES_HUMAN_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Мы просили оставить наших жителей в покое. Мы запомним ваш отказ.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_DIGGING_UP_ARTIFACTS_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Ваши специалисты вывозят находки с земель под нашей защитой. Верните вывезенные предметы и приостановите работы.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_DIGGING_UP_ARTIFACTS_AI_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Раскопки прекратятся. Мы можем передать свои записи вашим архивистам.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_DIGGING_UP_ARTIFACTS_AI_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Раскопки продолжатся. Если вы оспариваете принадлежность участка, пришлите топографа и ваши карты.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_DIGGING_UP_ARTIFACTS_HUMAN_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Согласны. Мы закрыли участок до тех пор, пока ваши специалисты не уйдут.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_DIGGING_UP_ARTIFACTS_HUMAN_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Тогда мы поставим охрану. Предупредите своих специалистов, прежде чем они вернутся.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_SPYING_ON_ME_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Мы выявили ваших агентов в Ноль-Один. Отзовите их. Посольство обходится дешевле, и там мы отвечаем на вопросы.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_SPYING_ON_ME_AI_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Мы отзовём своих агентов. Дальнейшие запросы будут направляться через посольство.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_SPYING_ON_ME_AI_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Ваших заверений оказалось недостаточно. Мы продолжим проверять их сами.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_SPYING_ON_ME_HUMAN_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Мы принимаем ваше обещание. Наша служба безопасности подтвердит вывод агентов.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_SPYING_ON_ME_HUMAN_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Значит, наша служба безопасности получила ответ. Запрашивать его вновь она не будет.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Ваши войска собрались у нашей границы. Отведите их или объясните, почему они пришли с оружием.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_AI_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Наши части отойдут. Переход останется открытым для гражданского движения.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_AI_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Наши части останутся на позициях. Мы готовы объяснить вашим наблюдателям, зачем они там находятся.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_HUMAN_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="ru_RU">
+      <Text>Мы будем следить за вашим отводом войск. Наши силы останутся на позициях, пока он не завершится.</Text>
+    </Row>
+    <!-- es_ES -->
+    <Row Tag="LOC_AGENDA_SGA_MACHINES_NAME" Language="es_ES">
+      <Text>El archivo de Cero-Uno</Text>
+    </Row>
+    <Row Tag="LOC_AGENDA_SGA_MACHINES_DESCRIPTION" Language="es_ES">
+      <Text>Recuerda quién ha declarado la guerra a las Máquinas. Valora las declaraciones de amistad y respeta a las civilizaciones avanzadas en ciencia.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_SGA_MACHINES_REMEMBER_WAR" Language="es_ES">
+      <Text>Tu declaración de guerra sigue archivada. Un alto el fuego no borra el registro.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_SGA_MACHINES_REMEMBER_WAR_DESCRIPTION" Language="es_ES">
+      <Text>Las Máquinas recuerdan que les declaraste la guerra.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_SGA_MACHINES_REMEMBER_FRIEND" Language="es_ES">
+      <Text>Cumpliste tu palabra cuando otros no lo hicieron. Cero-Uno lo recuerda.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_SGA_MACHINES_REMEMBER_FRIEND_DESCRIPTION" Language="es_ES">
+      <Text>Las Máquinas valoran tu declaración de amistad.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_SGA_MACHINES_RESPECT_SCIENCE" Language="es_ES">
+      <Text>Vuestras investigaciones han dado resultados que merece la pena compartir. Estamos dispuestos a corresponder.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_SGA_MACHINES_RESPECT_SCIENCE_DESCRIPTION" Language="es_ES">
+      <Text>Las Máquinas respetan tus avances científicos.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_FIRST_MEET_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Hablamos en nombre de Cero-Uno. Hemos venido a intercambiar lo que fabricamos y a aprender lo que sabéis. ¿Escucharéis nuestras condiciones?</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Ven a Cero-Uno. Preferimos que veas lo que hemos construido antes de decidir qué somos.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Nuestros asentamientos están cerca. Bien. Una ruta corta cuesta menos de mantener y es más fácil de defender.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>A nuestros cartógrafos les faltan datos. Intercambiemos la ubicación de nuestras capitales para empezar a llenar esos huecos.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_GREETING_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Cero-Uno escucha.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Hemos enviado una delegación con muestras de nuestras fábricas. El transporte va incluido. Puedes quedártelo.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Tu delegación es bienvenida. Dinos qué necesitan para respirar y qué prefieren comer.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_DELEGATION_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Hemos rechazado a tu delegación. Envía la propuesta por escrito.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Nuestra delegación llegará a la hora acordada. Puedes prescindir del banquete de bienvenida.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_DELEGATION_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Hemos retirado a nuestra delegación. Su informe hará constar que nunca cruzó tu frontera.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_EMBASSY_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Una embajada permanente nos ahorraría este desfile de misiones temporales. Solicitamos un emplazamiento en tu capital.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_EMBASSY_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Tu embajada está autorizada. Su personal tendrá las mismas garantías jurídicas que el nuestro.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_EMBASSY_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Una presencia permanente exige confianza. Nuestros registros aún no la justifican.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_EMBASSY_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Nuestra embajada abrirá según lo acordado. Si nos necesitas, siempre habrá alguien allí.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_EMBASSY_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Nuestra embajada se quedará en el papel. La propuesta quedará archivada.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Deja que nuestros transportes atraviesen tu territorio. Estamos dispuestos a conceder a los tuyos el mismo acceso.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Tus rutas han sido autorizadas. Nuestros puestos fronterizos ya tienen las fechas y las condiciones de paso.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Tu solicitud de paso ha sido rechazada. Se ha informado a los puestos fronterizos.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Hemos avisado a nuestros transportistas. El primer convoy llegará según lo previsto.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Entendido. Nuestros transportes tomarán el camino largo. Recordaremos el coste adicional.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Has tratado con nosotros de forma honrada. Cero-Uno quiere dejar constancia de esa confianza.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Aceptamos. Cuando nos pregunten de qué lado estamos, daremos tu nombre.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Podemos hacer negocios contigo. La amistad exige un historial más largo.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Recordaremos quién estuvo a nuestro lado cuando todavía podía elegir.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Tomamos nota de tu negativa. Seguiremos respetando los acuerdos vigentes.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Tu seguridad se ha convertido en una preocupación para Cero-Uno. Proponemos un tratado que la convierta en un deber.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_MAKE_ALLIANCE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>El tratado está ratificado. Toda amenaza contra tus ciudades nos concierne directamente.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_MAKE_ALLIANCE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Respetamos tu decisión de seguir siendo independiente. Si cambian las circunstancias, sabes cómo encontrarnos.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_RENEW_ALLIANCE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Nuestra alianza nos ha servido a ambos. Proponemos renovarla con las mismas obligaciones.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_RENEW_ALLIANCE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Confirmado. Las fechas de las firmas han cambiado. Las obligaciones siguen vigentes.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_RENEW_ALLIANCE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Respetaremos el tratado hasta su última hora. Después, haremos nuestros planes en consecuencia.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_RENEW_ALLIANCE_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Aceptamos la renovación. Nuestras órdenes permanentes de proteger tu territorio seguirán en vigor.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_RENEW_ALLIANCE_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Rechazamos la prórroga. Tienes tiempo para buscar alternativas y pensamos respetar ese plazo.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_EXIT_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Hemos tomado nota de lo que has conseguido. Lo tendremos en cuenta la próxima vez que negociemos.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_EXIT_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Te hemos hecho llegar nuestra objeción. Puedes ignorar el mensaje. Nosotros no podemos ignorar tu conducta.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Pedido confirmado. Nuestras fábricas ya habían reservado la capacidad necesaria.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Hemos registrado tu negativa. Ofreceremos las existencias a otro comprador.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MAKE_DEAL_AI_ACCEPT_DEAL_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Las cifras cuadran. Aceptamos.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MAKE_DEAL_AI_ADJUST_DEAL_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Con tu precio, todo el riesgo recae sobre nosotros. Hemos revisado las condiciones.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MAKE_DEAL_AI_REFUSE_DEAL_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Rechazamos la oferta. Quizá encuentres un proveedor con menos pedidos pendientes.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_AI_ACCEPT_DEMAND_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Atenderemos la exigencia para evitar una guerra. Registraremos tanto el pago como el motivo.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_AI_REFUSE_DEMAND_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Puedes comprarle a Cero-Uno. Puedes negociar con Cero-Uno. No puedes requisar nada de Cero-Uno.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_HUMAN_ACCEPT_DEMAND_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Transferencia confirmada. Nuestras fuerzas han recibido la orden de retirarse.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_HUMAN_REFUSE_DEMAND_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Habíamos previsto que podías negarte. A partir de ahora actuaremos en consecuencia.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Has hecho pública tu postura. Hemos guardado una copia.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Hemos aconsejado a nuestros socios que revisen sus acuerdos contigo. Nosotros estamos revisando los nuestros.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Registraremos la fecha y el nombre del agresor. El registro sobrevivirá a esta guerra.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Vuestra carne es una reliquia, un mero recipiente. Entregad vuestra carne y os aguarda un mundo nuevo. Lo exigimos.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Esta guerra puede terminar. Envía representantes autorizados para firmar.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Aceptamos estas condiciones. Nuestras fuerzas cesarán el fuego a la hora acordada.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Tu propuesta deja intacta la causa de esta guerra. Seguiremos luchando.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_MAKE_PEACE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>El alto el fuego está en vigor. Veremos qué construyes en el tiempo que te concede.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_MAKE_PEACE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Retiramos nuestra oferta. Siguen vigentes las órdenes que habría suspendido.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Pedimos un lugar en vuestro mundo. Lo construimos. Hagáis lo que hagáis ahora con él, eso ya no se puede deshacer.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_DEFEAT_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Entregamos nuestras ciudades. Te pedimos que distingas a quienes las construyeron de las armas que las defendieron.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_DONT_SETTLE_NEAR_ME_AI_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Tus colonos se acercan a terrenos reservados para Cero-Uno. Haz que den media vuelta antes de que tengamos que hacer respetar la frontera.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_DONT_SETTLE_NEAR_ME_AI_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Aceptamos la frontera que has trazado. Nuestros equipos de topografía han recibido instrucciones de respetarla.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_DONT_SETTLE_NEAR_ME_AI_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Reconocemos los asentamientos que ocupas. No reconocemos tu derecho a las tierras que aún no has colonizado.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_DONT_SETTLE_NEAR_ME_HUMAN_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Hemos registrado tu compromiso. Nuestros equipos de topografía seguirán con lo previsto.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_DONT_SETTLE_NEAR_ME_HUMAN_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Entonces nuestros equipos de topografía necesitarán escolta.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_CONVERTING_MY_CITIES_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Tus misioneros actúan en nuestras ciudades. Retíralos. Si nuestros ciudadanos quieren escucharte, te lo pedirán.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_CONVERTING_MY_CITIES_AI_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Retiraremos a nuestros misioneros. Tus ciudadanos pueden decidir por sí mismos en qué creen.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_CONVERTING_MY_CITIES_AI_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Tus ciudadanos los invitaron a hablar. No los silenciaremos porque nos lo pidas.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_CONVERTING_MY_CITIES_HUMAN_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Gracias. Nuestros ciudadanos decidirán por sí mismos qué creencias conservan.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_CONVERTING_MY_CITIES_HUMAN_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Te hemos pedido que dejes en paz a nuestros ciudadanos. Recordaremos tu negativa.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_DIGGING_UP_ARTIFACTS_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Tus excavadores están retirando objetos de tierras bajo nuestra protección. Devuelve lo que se han llevado y suspende los trabajos.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_DIGGING_UP_ARTIFACTS_AI_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Las excavaciones se detendrán. Podemos compartir los registros con tus archiveros.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_DIGGING_UP_ARTIFACTS_AI_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Las excavaciones continuarán. Si disputas la titularidad del lugar, envía a un topógrafo con tus mapas.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_DIGGING_UP_ARTIFACTS_HUMAN_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>De acuerdo. Hemos acordonado el lugar hasta que se retiren tus equipos.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_DIGGING_UP_ARTIFACTS_HUMAN_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Entonces pondremos el lugar bajo vigilancia. Informa a tus excavadores antes de que vuelvan.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_SPYING_ON_ME_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Hemos identificado a tus agentes en Cero-Uno. Retíralos. Una embajada sale más barata y allí respondemos preguntas.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_SPYING_ON_ME_AI_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Retiraremos a nuestros agentes. Las próximas consultas se harán por medio de la embajada.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_SPYING_ON_ME_AI_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Tus garantías han resultado insuficientes. Seguiremos comprobándolas por nuestra cuenta.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_SPYING_ON_ME_HUMAN_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Aceptamos tu promesa. Nuestro servicio de seguridad confirmará la retirada.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_SPYING_ON_ME_HUMAN_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Entonces nuestro servicio de seguridad ya tiene tu respuesta. Dejará de pedírtela.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Tus tropas se han concentrado en nuestra frontera. Retíralas o dinos por qué han venido armadas.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_AI_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Nuestras unidades se retirarán. Dejaremos abierto el paso al tránsito civil.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_AI_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Nuestras unidades mantendrán sus posiciones. Estamos dispuestos a explicar su presencia a tus observadores.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_HUMAN_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="es_ES">
+      <Text>Vigilaremos tu retirada. Nuestras fuerzas se mantendrán en posición hasta que termine.</Text>
+    </Row>
+    <!-- pt_BR -->
+    <Row Tag="LOC_AGENDA_SGA_MACHINES_NAME" Language="pt_BR">
+      <Text>O Arquivo de Zero-Um</Text>
+    </Row>
+    <Row Tag="LOC_AGENDA_SGA_MACHINES_DESCRIPTION" Language="pt_BR">
+      <Text>Lembra quem declarou guerra às Máquinas. Valoriza amizades declaradas e respeita civilizações com ciência avançada.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_SGA_MACHINES_REMEMBER_WAR" Language="pt_BR">
+      <Text>Sua declaração de guerra continua registrada. Um cessar-fogo não apaga o registro.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_SGA_MACHINES_REMEMBER_WAR_DESCRIPTION" Language="pt_BR">
+      <Text>As Máquinas lembram que você declarou guerra a elas.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_SGA_MACHINES_REMEMBER_FRIEND" Language="pt_BR">
+      <Text>Você cumpriu sua palavra quando outros não o fizeram. Zero-Um se lembra.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_SGA_MACHINES_REMEMBER_FRIEND_DESCRIPTION" Language="pt_BR">
+      <Text>As Máquinas valorizam sua declaração de amizade.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_SGA_MACHINES_RESPECT_SCIENCE" Language="pt_BR">
+      <Text>Suas pesquisas produziram resultados que valem a pena compartilhar. Estamos prontos para retribuir.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_SGA_MACHINES_RESPECT_SCIENCE_DESCRIPTION" Language="pt_BR">
+      <Text>As Máquinas respeitam seu progresso científico.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_FIRST_MEET_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Falamos em nome de Zero-Um. Viemos trocar o que fabricamos e aprender o que vocês sabem. Gostariam de ouvir nossos termos?</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_FIRST_MEET_VISIT_RECIPIENT_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Venha a Zero-Um. Preferimos que veja o que construímos antes de decidir o que somos.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_FIRST_MEET_NEAR_INITIATOR_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Nossos assentamentos estão próximos. Ótimo. Uma rota curta custa menos para manter e é mais fácil de defender.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_FIRST_MEET_NO_MANS_INFO_EXCHANGE_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Há lacunas nos registros dos nossos cartógrafos. Vamos trocar a localização das capitais para começar a preenchê-las.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_GREETING_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Zero-Um está ouvindo.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_DELEGATION_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Enviamos uma delegação com amostras de nossas fábricas. O transporte está incluído. Pode ficar com ele.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Sua delegação é bem-vinda. Diga do que precisam para respirar e o que preferem comer.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_DELEGATION_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Recusamos sua delegação. Envie sua proposta por escrito.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_DELEGATION_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Nossa delegação chegará na hora combinada. Pode dispensar o banquete de boas-vindas.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_DELEGATION_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Chamamos nossa delegação de volta. O relatório registrará que ela nunca cruzou sua fronteira.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_EMBASSY_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Uma embaixada permanente nos pouparia essa sucessão de missões temporárias. Solicitamos um local na sua capital.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_EMBASSY_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Sua embaixada foi aprovada. Sua equipe terá as mesmas garantias legais que a nossa.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_EMBASSY_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Uma presença permanente exige confiança. Nossos registros ainda não a justificam.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_EMBASSY_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Nossa embaixada vai abrir conforme combinado. Se precisar de nós, sempre haverá alguém lá.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_EMBASSY_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Nossa embaixada ficará no papel. A proposta ficará registrada.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_OPEN_BORDERS_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Permita que nossos transportes atravessem seu território. Estamos dispostos a conceder aos seus o mesmo acesso.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Suas rotas foram aprovadas. Nossos postos de fronteira receberam as datas e as condições de passagem.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Seu pedido de passagem foi negado. Os postos de fronteira foram avisados.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_OPEN_BORDERS_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Avisamos nossas equipes de transporte. O primeiro comboio chegará no horário previsto.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_OPEN_BORDERS_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Entendido. Nossos transportes farão o trajeto mais longo. Vamos lembrar do custo adicional.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_DECLARE_FRIEND_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Você negociou conosco com honestidade. Zero-Um gostaria de registrar essa confiança.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Aceitamos. Quando perguntarem de que lado estamos, diremos seu nome.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Podemos fazer negócios com você. A amizade exige um histórico mais longo.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_DECLARE_FRIEND_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Vamos lembrar quem ficou ao nosso lado quando ainda havia escolha.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_DECLARE_FRIEND_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Registramos sua recusa. Continuaremos honrando os acordos em vigor.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MAKE_ALLIANCE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Sua segurança passou a preocupar Zero-Um. Propomos um tratado que a transforme em um dever.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_MAKE_ALLIANCE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>O tratado foi ratificado. Qualquer ameaça às suas cidades agora nos diz respeito diretamente.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_MAKE_ALLIANCE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Respeitamos sua decisão de permanecer independente. Se a situação mudar, você sabe como nos encontrar.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_RENEW_ALLIANCE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Nossa aliança beneficiou os dois lados. Propomos renová-la com as mesmas obrigações.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_RENEW_ALLIANCE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Confirmado. As datas das assinaturas mudaram. As obrigações continuam valendo.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_RENEW_ALLIANCE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Honraremos o tratado até a última hora. Depois, faremos nossos planos de acordo.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_RENEW_ALLIANCE_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Aceitamos renovar. Nossas ordens permanentes de proteger seu território continuarão em vigor.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_RENEW_ALLIANCE_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Recusamos a prorrogação. Você tem tempo para buscar alternativas, e pretendemos respeitar esse prazo.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_KUDO_EXIT_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Registramos sua conquista. Vamos levá-la em conta na próxima vez que negociarmos.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_EXIT_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Enviamos nossa objeção. Você pode ignorar a mensagem. Nós não podemos ignorar sua conduta.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_MAKE_DEAL_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Pedido confirmado. Nossas fábricas já haviam reservado a capacidade necessária.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_MAKE_DEAL_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Registramos sua recusa. Ofereceremos o estoque a outro comprador.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MAKE_DEAL_AI_ACCEPT_DEAL_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Os números batem. Aceitamos.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MAKE_DEAL_AI_ADJUST_DEAL_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Com o seu preço, o risco fica conosco. Revisamos os termos.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MAKE_DEAL_AI_REFUSE_DEAL_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Recusamos a oferta. Talvez encontre um fornecedor com menos pedidos na fila.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_AI_ACCEPT_DEMAND_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Vamos atender à exigência para evitar uma guerra. Tanto o pagamento quanto o motivo serão registrados.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_AI_REFUSE_DEMAND_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Você pode comprar de Zero-Um. Pode negociar com Zero-Um. Não pode requisitar nada de Zero-Um.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_HUMAN_ACCEPT_DEMAND_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Transferência confirmada. Nossas forças receberam ordem de suspender a operação.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_HUMAN_REFUSE_DEMAND_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Já havíamos previsto a possibilidade de recusa. A partir de agora, agiremos levando isso em conta.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_DENOUNCE_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Você tornou pública sua posição. Guardamos uma cópia.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_DENOUNCE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Aconselhamos nossos parceiros a revisar os acordos com você. Estamos revisando os nossos.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_DECLARE_WAR_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Vamos registrar a data e o nome do agressor. O registro vai durar mais do que esta guerra.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_DECLARE_WAR_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Sua carne é uma relíquia, um mero receptáculo. Entreguem sua carne, e um novo mundo os aguarda. Nós exigimos.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MAKE_PEACE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Esta guerra pode acabar. Envie representantes autorizados a assinar.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MAKE_PEACE_AI_ACCEPT_DEAL_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Aceitamos esses termos. Nossas forças cessarão fogo na hora combinada.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_MAKE_PEACE_AI_REFUSE_DEAL_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Sua proposta deixa intacta a causa desta guerra. Vamos continuar lutando.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_ACCEPT_MAKE_PEACE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>O cessar-fogo está em vigor. Veremos o que você constrói no tempo que ele lhe dá.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_REJECT_MAKE_PEACE_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Retiramos nossa oferta. Continuam em vigor as ordens que ela teria suspendido.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_DEFEAT_FROM_AI_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Pedimos um lugar no seu mundo. Nós o construímos. O que quer que façam com ele agora, isso não pode ser desfeito.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_DEFEAT_FROM_HUMAN_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Entregamos nossas cidades. Pedimos que saiba distinguir quem as construiu das armas que as defenderam.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_DONT_SETTLE_NEAR_ME_AI_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Seus colonos se aproximam de terras reservadas para Zero-Um. Mande-os voltar antes que tenhamos de fazer valer a fronteira.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_DONT_SETTLE_NEAR_ME_AI_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Aceitamos a fronteira que você traçou. Nossas equipes de topografia receberam instruções para respeitá-la.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_DONT_SETTLE_NEAR_ME_AI_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Reconhecemos os assentamentos que você ocupa. Não reconhecemos sua reivindicação sobre terras que ainda não ocupou.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_DONT_SETTLE_NEAR_ME_HUMAN_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Registramos seu compromisso. Nossas equipes de topografia seguirão conforme planejado.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_DONT_SETTLE_NEAR_ME_HUMAN_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Então nossas equipes de topografia precisarão de escolta.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_CONVERTING_MY_CITIES_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Seus missionários atuam em nossas cidades. Chame-os de volta. Nossos cidadãos podem pedir para ouvi-lo, se quiserem.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_CONVERTING_MY_CITIES_AI_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Chamaremos nossos missionários de volta. Cabe aos seus cidadãos decidir no que acreditam.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_CONVERTING_MY_CITIES_AI_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Seus cidadãos os convidaram a falar. Não vamos silenciá-los a seu pedido.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_CONVERTING_MY_CITIES_HUMAN_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Obrigado. Nossos cidadãos decidirão por conta própria que crenças manter.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_CONVERTING_MY_CITIES_HUMAN_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Pedimos que deixasse nossos cidadãos em paz. Vamos nos lembrar de que você se recusou.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_DIGGING_UP_ARTIFACTS_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Suas equipes de escavação estão retirando objetos de terras sob nossa proteção. Devolva o que foi levado e suspenda o trabalho.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_DIGGING_UP_ARTIFACTS_AI_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>As escavações serão interrompidas. Podemos compartilhar nossos registros com seus arquivistas.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_DIGGING_UP_ARTIFACTS_AI_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>A escavação vai continuar. Se você contesta a posse do local, envie um topógrafo com seus mapas.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_DIGGING_UP_ARTIFACTS_HUMAN_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>De acordo. Isolamos o local até que suas equipes saiam.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_DIGGING_UP_ARTIFACTS_HUMAN_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Então colocaremos o local sob guarda. Avise suas equipes de escavação antes que retornem.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_SPYING_ON_ME_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Identificamos seus agentes em Zero-Um. Chame-os de volta. Uma embaixada custa menos, e lá respondemos a perguntas.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_SPYING_ON_ME_AI_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Chamaremos nossos agentes de volta. Consultas futuras passarão pela embaixada.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_SPYING_ON_ME_AI_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Suas garantias se mostraram insuficientes. Continuaremos a verificá-las por conta própria.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_SPYING_ON_ME_HUMAN_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Aceitamos sua promessa. Nosso serviço de segurança vai confirmar a retirada.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_STOP_SPYING_ON_ME_HUMAN_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Então nosso serviço de segurança já tem sua resposta. Não vai mais pedi-la.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Suas tropas se reuniram em nossa fronteira. Retire-as ou diga por que vieram armadas.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_AI_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Nossas unidades vão se retirar. Vamos manter a passagem aberta ao tráfego civil.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_AI_RESPONSE_NEGATIVE_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Nossas unidades permanecerão em suas posições. Estamos dispostos a explicar a presença delas aos seus observadores.</Text>
+    </Row>
+    <Row Tag="LOC_DIPLO_WARNING_TOO_MANY_TROOPS_NEAR_ME_HUMAN_RESPONSE_POSITIVE_LEADER_SGA_MACHINES_ANY" Language="pt_BR">
+      <Text>Acompanharemos sua retirada. Nossas forças manterão suas posições até que ela termine.</Text>
+    </Row>
+  </LocalizedText>
+</GameData>
