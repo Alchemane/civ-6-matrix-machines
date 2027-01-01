@@ -540,6 +540,7 @@
 			<LibraryName text="UITexture" />
 			<PackageDependencies>
 				<Element text="UI/Machines_Icons.blp" />
+				<Element text="UI/Machines_UnitIcons.blp" />
 				<Element text="Machines_UILeaders.blp" />
 			</PackageDependencies>
 		</Element>

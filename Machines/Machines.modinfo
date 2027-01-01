@@ -122,9 +122,11 @@
     <File>Platforms/MacOS/BLPs/Machines_LeaderFallbacks.blp</File>
     <File>Platforms/MacOS/BLPs/Machines_UILeaders.blp</File>
     <File>Platforms/MacOS/BLPs/UI/Machines_Icons.blp</File>
+    <File>Platforms/MacOS/BLPs/UI/Machines_UnitIcons.blp</File>
     <File>Platforms/Windows/BLPs/Machines_LeaderFallbacks.blp</File>
     <File>Platforms/Windows/BLPs/Machines_UILeaders.blp</File>
     <File>Platforms/Windows/BLPs/UI/Machines_Icons.blp</File>
+    <File>Platforms/Windows/BLPs/UI/Machines_UnitIcons.blp</File>
     <File>Text/Machines_Text.xml</File>
     <File>Text/Machines_Text_Diplomacy.xml</File>
     <File>Core/Lua/Machines_Siege.lua</File>
