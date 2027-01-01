@@ -1,6 +1,6 @@
 # Civilization VI - The Matrix Machines (Overpowered)
 
-Adds the Machines from *The Matrix* as a playable civilization in Civilization VI. Build Human Battery Farms, expand the Matrix through conquest and deploy Sentinels, Diggers and Armadas.
+IMBA/OP WARNING. This version is EXTREMELY STRONG and is deliberately overpowered. DO NOT INSTALL IF YOU DO NOT LIKE IMBA CONTENT.
 
 **This edition is deliberately overpowered.** For a game closer to vanilla balance, try [The Machines (Balanced)](https://steamcommunity.com/sharedfiles/filedetails/?id=3853159917).
 
